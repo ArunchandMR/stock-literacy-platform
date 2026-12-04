@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-03T12:53:12.315058Z",
-  "runTimeIST": "03 Dec 2026, 06:22 PM IST",
+  "lastUpdated": "2026-12-04T19:28:07.376171Z",
+  "runTimeIST": "05 Dec 2026, 12:56 AM IST",
   "totalScanned": 500,
   "marketRegime": {
     "regime": "positive",
@@ -676,7 +676,7 @@
       "emaSpread": 0.941,
       "rsi": 61.97,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 0.479,
+      "volumeRatio": 0.48,
       "momBucket": "Move <3%",
       "atr": 1248.21,
       "atrStopFloor": 30827.68,
@@ -2134,7 +2134,7 @@
       "emaSpread": 0.295,
       "rsi": 59.47,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.776,
+      "volumeRatio": 0.777,
       "momBucket": "Move <3%",
       "atr": 5.48,
       "atrStopFloor": 165.19,
@@ -3562,7 +3562,7 @@
       "emaSpread": 0.974,
       "rsi": 56.92,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.886,
+      "volumeRatio": 0.889,
       "momBucket": "Move <3%",
       "atr": 5.91,
       "atrStopFloor": 220.17,
@@ -3776,7 +3776,7 @@
       "emaSpread": 1.296,
       "rsi": 56.91,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.646,
+      "volumeRatio": 0.647,
       "momBucket": "Move <3%",
       "atr": 2165.36,
       "atrStopFloor": 126176.96,
@@ -4398,7 +4398,7 @@
       "emaSpread": 0.421,
       "rsi": 56.27,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.772,
+      "volumeRatio": 0.774,
       "momBucket": "Move <3%",
       "atr": 438.21,
       "atrStopFloor": 12542.68,
@@ -4786,7 +4786,7 @@
       "emaSpread": 1.33,
       "rsi": 55.66,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.636,
+      "volumeRatio": 0.637,
       "momBucket": "Move <3%",
       "atr": 41.54,
       "atrStopFloor": 1838.2,
@@ -6010,7 +6010,7 @@
       "emaSpread": 0.798,
       "rsi": 54.89,
       "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.522,
+      "volumeRatio": 0.523,
       "momBucket": "Move <3%",
       "atr": 4.09,
       "atrStopFloor": 143.57,
@@ -6642,7 +6642,7 @@
       "emaSpread": 1.304,
       "rsi": 54.58,
       "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.344,
+      "volumeRatio": 0.345,
       "momBucket": "Move <3%",
       "atr": 27.79,
       "atrStopFloor": 614.97,
@@ -6846,7 +6846,7 @@
       "emaSpread": 0.702,
       "rsi": 54.29,
       "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.07,
+      "volumeRatio": 0.071,
       "momBucket": "Move <3%",
       "atr": 27.23,
       "atrStopFloor": 738.76,
@@ -7067,6 +7067,200 @@
       "marketRegime": "positive"
     },
     {
+      "ticker": "ZYDUSLIFE.NS",
+      "name": "ZYDUSLIFE",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "Strategy A: EMA compressed (1.36%) + Vol dry-up (0.27x). RSI 53.95 [RSI 50\u201355]",
+      "alertLevel": "setup",
+      "currentPrice": 1205.8,
+      "ema20": 1193.6,
+      "ema50": 1177.59,
+      "emaSpread": 1.36,
+      "rsi": 53.95,
+      "rsiBucket": "RSI 50\u201355",
+      "volumeRatio": 0.266,
+      "momBucket": "Move <3%",
+      "atr": 26.85,
+      "atrStopFloor": 1165.52,
+      "ema20StopFloor": 1193.6,
+      "swingLowFloor": 1152.1,
+      "isCompressed": true,
+      "isVolumeDryUp": true,
+      "stratA_active": true,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 1266.6,
+        "boxLow": 1152.1,
+        "boxDepth": 9.94,
+        "boxDuration": 0,
+        "ceilTouches": 0,
+        "floorTouches": 0,
+        "closeViolations": 0,
+        "boxNote": "Range too narrow: 9.9% < 20.0% required"
+      },
+      "cohort": "A_ONLY",
+      "cohortLabel": "\u26a1 Strategy A \u2014 Momentum Compression",
+      "framework": "A",
+      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
+      "backtest": {
+        "btEvents": 154,
+        "btWinRate": 10.4,
+        "btProfitFactor": 0.409,
+        "btExpectancy": -1.652,
+        "btMaxDrawdown": 13.55,
+        "btAvgMAE": 5.111,
+        "btAvgMFE": 6.567,
+        "btAvgWin": 11.004,
+        "btAvgLoss": 3.121,
+        "btMedT5": 0.289,
+        "btMedT20": -0.756,
+        "btMeetsRR": false,
+        "btNote": "154 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 154,
+            "wins": 10,
+            "losses": 144,
+            "winRate": 6.5,
+            "avgWin": 11.085,
+            "avgLoss": 2.0,
+            "profitFactor": 0.385,
+            "expectancy": -1.1495
+          },
+          "atr1_5x": {
+            "events": 154,
+            "wins": 16,
+            "losses": 138,
+            "winRate": 10.4,
+            "avgWin": 11.004,
+            "avgLoss": 3.121,
+            "profitFactor": 0.409,
+            "expectancy": -1.652
+          },
+          "ema20": {
+            "events": 154,
+            "wins": 5,
+            "losses": 149,
+            "winRate": 3.2,
+            "avgWin": 10.995,
+            "avgLoss": 1.795,
+            "profitFactor": 0.206,
+            "expectancy": -1.3857
+          },
+          "swingLow": {
+            "events": 154,
+            "wins": 14,
+            "losses": 140,
+            "winRate": 9.1,
+            "avgWin": 11.14,
+            "avgLoss": 2.577,
+            "profitFactor": 0.432,
+            "expectancy": -1.3288
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 16,
+            "wins": 2,
+            "losses": 14,
+            "winRate": 12.5,
+            "avgWin": 10.692,
+            "avgLoss": 3.453,
+            "profitFactor": 0.442,
+            "expectancy": -1.6849
+          },
+          "RSI 40\u201350": {
+            "events": 60,
+            "wins": 8,
+            "losses": 52,
+            "winRate": 13.3,
+            "avgWin": 11.209,
+            "avgLoss": 3.165,
+            "profitFactor": 0.545,
+            "expectancy": -1.2533
+          },
+          "RSI 50\u201355": {
+            "events": 35,
+            "wins": 3,
+            "losses": 32,
+            "winRate": 8.6,
+            "avgWin": 10.926,
+            "avgLoss": 3.282,
+            "profitFactor": 0.312,
+            "expectancy": -2.0601
+          },
+          "RSI 55\u201360": {
+            "events": 31,
+            "wins": 3,
+            "losses": 28,
+            "winRate": 9.7,
+            "avgWin": 10.744,
+            "avgLoss": 2.784,
+            "profitFactor": 0.414,
+            "expectancy": -1.4718
+          },
+          "RSI 60\u201365": {
+            "events": 10,
+            "wins": 0,
+            "losses": 10,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.876,
+            "profitFactor": 0.0,
+            "expectancy": -2.876
+          },
+          "RSI >65": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.03,
+            "profitFactor": 0.0,
+            "expectancy": -3.03
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 152,
+            "wins": 16,
+            "losses": 136,
+            "winRate": 10.5,
+            "avgWin": 11.004,
+            "avgLoss": 3.099,
+            "profitFactor": 0.418,
+            "expectancy": -1.6182
+          },
+          "Move 3\u20134%": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 4.65,
+            "profitFactor": 0.0,
+            "expectancy": -4.65
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 154,
+            "wins": 16,
+            "losses": 138,
+            "winRate": 10.4,
+            "avgWin": 11.004,
+            "avgLoss": 3.121,
+            "profitFactor": 0.409,
+            "expectancy": -1.652
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
       "ticker": "NATCOPHARM.NS",
       "name": "NATCOPHARM",
       "sector": "NSE",
@@ -7265,200 +7459,6 @@
             "avgLoss": 3.847,
             "profitFactor": 0.917,
             "expectancy": -0.2385
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
-      "ticker": "ZYDUSLIFE.NS",
-      "name": "ZYDUSLIFE",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "Strategy A: EMA compressed (1.36%) + Vol dry-up (0.27x). RSI 53.95 [RSI 50\u201355]",
-      "alertLevel": "setup",
-      "currentPrice": 1205.8,
-      "ema20": 1193.6,
-      "ema50": 1177.59,
-      "emaSpread": 1.36,
-      "rsi": 53.95,
-      "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.266,
-      "momBucket": "Move <3%",
-      "atr": 26.85,
-      "atrStopFloor": 1165.52,
-      "ema20StopFloor": 1193.6,
-      "swingLowFloor": 1152.1,
-      "isCompressed": true,
-      "isVolumeDryUp": true,
-      "stratA_active": true,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 1266.6,
-        "boxLow": 1152.1,
-        "boxDepth": 9.94,
-        "boxDuration": 0,
-        "ceilTouches": 0,
-        "floorTouches": 0,
-        "closeViolations": 0,
-        "boxNote": "Range too narrow: 9.9% < 20.0% required"
-      },
-      "cohort": "A_ONLY",
-      "cohortLabel": "\u26a1 Strategy A \u2014 Momentum Compression",
-      "framework": "A",
-      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
-      "backtest": {
-        "btEvents": 154,
-        "btWinRate": 10.4,
-        "btProfitFactor": 0.409,
-        "btExpectancy": -1.652,
-        "btMaxDrawdown": 13.55,
-        "btAvgMAE": 5.111,
-        "btAvgMFE": 6.567,
-        "btAvgWin": 11.004,
-        "btAvgLoss": 3.121,
-        "btMedT5": 0.289,
-        "btMedT20": -0.756,
-        "btMeetsRR": false,
-        "btNote": "154 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 154,
-            "wins": 10,
-            "losses": 144,
-            "winRate": 6.5,
-            "avgWin": 11.085,
-            "avgLoss": 2.0,
-            "profitFactor": 0.385,
-            "expectancy": -1.1495
-          },
-          "atr1_5x": {
-            "events": 154,
-            "wins": 16,
-            "losses": 138,
-            "winRate": 10.4,
-            "avgWin": 11.004,
-            "avgLoss": 3.121,
-            "profitFactor": 0.409,
-            "expectancy": -1.652
-          },
-          "ema20": {
-            "events": 154,
-            "wins": 5,
-            "losses": 149,
-            "winRate": 3.2,
-            "avgWin": 10.995,
-            "avgLoss": 1.795,
-            "profitFactor": 0.206,
-            "expectancy": -1.3857
-          },
-          "swingLow": {
-            "events": 154,
-            "wins": 14,
-            "losses": 140,
-            "winRate": 9.1,
-            "avgWin": 11.14,
-            "avgLoss": 2.577,
-            "profitFactor": 0.432,
-            "expectancy": -1.3288
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 16,
-            "wins": 2,
-            "losses": 14,
-            "winRate": 12.5,
-            "avgWin": 10.692,
-            "avgLoss": 3.453,
-            "profitFactor": 0.442,
-            "expectancy": -1.6849
-          },
-          "RSI 40\u201350": {
-            "events": 60,
-            "wins": 8,
-            "losses": 52,
-            "winRate": 13.3,
-            "avgWin": 11.209,
-            "avgLoss": 3.165,
-            "profitFactor": 0.545,
-            "expectancy": -1.2533
-          },
-          "RSI 50\u201355": {
-            "events": 35,
-            "wins": 3,
-            "losses": 32,
-            "winRate": 8.6,
-            "avgWin": 10.926,
-            "avgLoss": 3.282,
-            "profitFactor": 0.312,
-            "expectancy": -2.0601
-          },
-          "RSI 55\u201360": {
-            "events": 31,
-            "wins": 3,
-            "losses": 28,
-            "winRate": 9.7,
-            "avgWin": 10.744,
-            "avgLoss": 2.784,
-            "profitFactor": 0.414,
-            "expectancy": -1.4718
-          },
-          "RSI 60\u201365": {
-            "events": 10,
-            "wins": 0,
-            "losses": 10,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.876,
-            "profitFactor": 0.0,
-            "expectancy": -2.876
-          },
-          "RSI >65": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.03,
-            "profitFactor": 0.0,
-            "expectancy": -3.03
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 152,
-            "wins": 16,
-            "losses": 136,
-            "winRate": 10.5,
-            "avgWin": 11.004,
-            "avgLoss": 3.099,
-            "profitFactor": 0.418,
-            "expectancy": -1.6182
-          },
-          "Move 3\u20134%": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 4.65,
-            "profitFactor": 0.0,
-            "expectancy": -4.65
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 154,
-            "wins": 16,
-            "losses": 138,
-            "winRate": 10.4,
-            "avgWin": 11.004,
-            "avgLoss": 3.121,
-            "profitFactor": 0.409,
-            "expectancy": -1.652
           }
         }
       },
@@ -8752,7 +8752,7 @@
       "emaSpread": 0.862,
       "rsi": 52.04,
       "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.655,
+      "volumeRatio": 0.656,
       "momBucket": "Move <3%",
       "atr": 3.37,
       "atrStopFloor": 103.79,
@@ -9381,200 +9381,6 @@
       "marketRegime": "positive"
     },
     {
-      "ticker": "EMBASSY.NS",
-      "name": "EMBASSY",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "Strategy A: EMA compressed (0.88%) + Vol dry-up (0.46x). RSI 51.44 [RSI 50\u201355]",
-      "alertLevel": "setup",
-      "currentPrice": 422.65,
-      "ema20": 421.0,
-      "ema50": 424.72,
-      "emaSpread": 0.876,
-      "rsi": 51.44,
-      "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.462,
-      "momBucket": "Move <3%",
-      "atr": 5.62,
-      "atrStopFloor": 414.21,
-      "ema20StopFloor": 421.0,
-      "swingLowFloor": 407.0,
-      "isCompressed": true,
-      "isVolumeDryUp": true,
-      "stratA_active": true,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 426.4,
-        "boxLow": 407.0,
-        "boxDepth": 4.77,
-        "boxDuration": 0,
-        "ceilTouches": 0,
-        "floorTouches": 0,
-        "closeViolations": 0,
-        "boxNote": "Range too narrow: 4.8% < 20.0% required"
-      },
-      "cohort": "A_ONLY",
-      "cohortLabel": "\u26a1 Strategy A \u2014 Momentum Compression",
-      "framework": "B",
-      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
-      "backtest": {
-        "btEvents": 347,
-        "btWinRate": 0.0,
-        "btProfitFactor": 0.0,
-        "btExpectancy": -2.286,
-        "btMaxDrawdown": 10.83,
-        "btAvgMAE": 3.147,
-        "btAvgMFE": 3.611,
-        "btAvgWin": 0,
-        "btAvgLoss": 2.286,
-        "btMedT5": 0.093,
-        "btMedT20": 0.359,
-        "btMeetsRR": false,
-        "btNote": "347 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 347,
-            "wins": 0,
-            "losses": 347,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.0,
-            "profitFactor": 0.0,
-            "expectancy": -2.0
-          },
-          "atr1_5x": {
-            "events": 347,
-            "wins": 0,
-            "losses": 347,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.286,
-            "profitFactor": 0.0,
-            "expectancy": -2.286
-          },
-          "ema20": {
-            "events": 347,
-            "wins": 0,
-            "losses": 347,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 1.09,
-            "profitFactor": 0.0,
-            "expectancy": -1.09
-          },
-          "swingLow": {
-            "events": 347,
-            "wins": 0,
-            "losses": 347,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 1.98,
-            "profitFactor": 0.0,
-            "expectancy": -1.98
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 25,
-            "wins": 0,
-            "losses": 25,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.514,
-            "profitFactor": 0.0,
-            "expectancy": -2.514
-          },
-          "RSI 40\u201350": {
-            "events": 143,
-            "wins": 0,
-            "losses": 143,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.325,
-            "profitFactor": 0.0,
-            "expectancy": -2.325
-          },
-          "RSI 50\u201355": {
-            "events": 95,
-            "wins": 0,
-            "losses": 95,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.218,
-            "profitFactor": 0.0,
-            "expectancy": -2.218
-          },
-          "RSI 55\u201360": {
-            "events": 50,
-            "wins": 0,
-            "losses": 50,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.2,
-            "profitFactor": 0.0,
-            "expectancy": -2.2
-          },
-          "RSI 60\u201365": {
-            "events": 24,
-            "wins": 0,
-            "losses": 24,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.278,
-            "profitFactor": 0.0,
-            "expectancy": -2.278
-          },
-          "RSI >65": {
-            "events": 10,
-            "wins": 0,
-            "losses": 10,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.241,
-            "profitFactor": 0.0,
-            "expectancy": -2.241
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 344,
-            "wins": 0,
-            "losses": 344,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.284,
-            "profitFactor": 0.0,
-            "expectancy": -2.284
-          },
-          "Move 3\u20134%": {
-            "events": 3,
-            "wins": 0,
-            "losses": 3,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.464,
-            "profitFactor": 0.0,
-            "expectancy": -2.464
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 347,
-            "wins": 0,
-            "losses": 347,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.286,
-            "profitFactor": 0.0,
-            "expectancy": -2.286
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
       "ticker": "LICI.NS",
       "name": "LICI",
       "sector": "NSE",
@@ -9763,210 +9569,6 @@
             "avgLoss": 3.123,
             "profitFactor": 0.342,
             "expectancy": -1.8763
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
-      "ticker": "MGL.NS",
-      "name": "MGL",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "Strategy A: EMA compressed (0.50%) + Vol dry-up (0.60x). RSI 51.37 [RSI 50\u201355]",
-      "alertLevel": "setup",
-      "currentPrice": 1091.5,
-      "ema20": 1089.54,
-      "ema50": 1084.15,
-      "emaSpread": 0.497,
-      "rsi": 51.37,
-      "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.602,
-      "momBucket": "Move <3%",
-      "atr": 28.03,
-      "atrStopFloor": 1049.46,
-      "ema20StopFloor": 1089.54,
-      "swingLowFloor": 1000.0,
-      "isCompressed": true,
-      "isVolumeDryUp": true,
-      "stratA_active": true,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 1178.8,
-        "boxLow": 1000.0,
-        "boxDepth": 17.88,
-        "boxDuration": 0,
-        "ceilTouches": 0,
-        "floorTouches": 0,
-        "closeViolations": 0,
-        "boxNote": "Range too narrow: 17.9% < 20.0% required"
-      },
-      "cohort": "A_ONLY",
-      "cohortLabel": "\u26a1 Strategy A \u2014 Momentum Compression",
-      "framework": "A",
-      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
-      "backtest": {
-        "btEvents": 187,
-        "btWinRate": 17.1,
-        "btProfitFactor": 0.61,
-        "btExpectancy": -1.2866,
-        "btMaxDrawdown": 31.36,
-        "btAvgMAE": 6.825,
-        "btAvgMFE": 6.909,
-        "btAvgWin": 11.761,
-        "btAvgLoss": 3.978,
-        "btMedT5": 0.305,
-        "btMedT20": -1.554,
-        "btMeetsRR": false,
-        "btNote": "187 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 187,
-            "wins": 20,
-            "losses": 167,
-            "winRate": 10.7,
-            "avgWin": 11.392,
-            "avgLoss": 2.0,
-            "profitFactor": 0.682,
-            "expectancy": -0.5671
-          },
-          "atr1_5x": {
-            "events": 187,
-            "wins": 32,
-            "losses": 155,
-            "winRate": 17.1,
-            "avgWin": 11.761,
-            "avgLoss": 3.978,
-            "profitFactor": 0.61,
-            "expectancy": -1.2866
-          },
-          "ema20": {
-            "events": 187,
-            "wins": 5,
-            "losses": 182,
-            "winRate": 2.7,
-            "avgWin": 15.609,
-            "avgLoss": 2.573,
-            "profitFactor": 0.167,
-            "expectancy": -2.0821
-          },
-          "swingLow": {
-            "events": 187,
-            "wins": 32,
-            "losses": 155,
-            "winRate": 17.1,
-            "avgWin": 11.85,
-            "avgLoss": 3.651,
-            "profitFactor": 0.67,
-            "expectancy": -1.0003
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 22,
-            "wins": 5,
-            "losses": 17,
-            "winRate": 22.7,
-            "avgWin": 10.886,
-            "avgLoss": 4.094,
-            "profitFactor": 0.782,
-            "expectancy": -0.6935
-          },
-          "RSI 40\u201350": {
-            "events": 77,
-            "wins": 17,
-            "losses": 60,
-            "winRate": 22.1,
-            "avgWin": 11.248,
-            "avgLoss": 3.506,
-            "profitFactor": 0.909,
-            "expectancy": -0.2454
-          },
-          "RSI 50\u201355": {
-            "events": 46,
-            "wins": 6,
-            "losses": 40,
-            "winRate": 13.0,
-            "avgWin": 10.478,
-            "avgLoss": 4.058,
-            "profitFactor": 0.387,
-            "expectancy": -2.1683
-          },
-          "RSI 55\u201360": {
-            "events": 22,
-            "wins": 1,
-            "losses": 21,
-            "winRate": 4.5,
-            "avgWin": 10.432,
-            "avgLoss": 4.599,
-            "profitFactor": 0.108,
-            "expectancy": -3.9226
-          },
-          "RSI 60\u201365": {
-            "events": 12,
-            "wins": 3,
-            "losses": 9,
-            "winRate": 25.0,
-            "avgWin": 19.132,
-            "avgLoss": 4.471,
-            "profitFactor": 1.426,
-            "expectancy": 1.4298
-          },
-          "RSI >65": {
-            "events": 8,
-            "wins": 0,
-            "losses": 8,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 4.68,
-            "profitFactor": 0.0,
-            "expectancy": -4.68
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 176,
-            "wins": 30,
-            "losses": 146,
-            "winRate": 17.0,
-            "avgWin": 11.866,
-            "avgLoss": 3.959,
-            "profitFactor": 0.616,
-            "expectancy": -1.2687
-          },
-          "Move 3\u20134%": {
-            "events": 9,
-            "wins": 2,
-            "losses": 7,
-            "winRate": 22.2,
-            "avgWin": 10.181,
-            "avgLoss": 4.625,
-            "profitFactor": 0.629,
-            "expectancy": -1.3381
-          },
-          "Move 4\u20135%": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.091,
-            "profitFactor": 0.0,
-            "expectancy": -3.091
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 187,
-            "wins": 32,
-            "losses": 155,
-            "winRate": 17.1,
-            "avgWin": 11.761,
-            "avgLoss": 3.978,
-            "profitFactor": 0.61,
-            "expectancy": -1.2866
           }
         }
       },
@@ -10177,6 +9779,210 @@
       "marketRegime": "positive"
     },
     {
+      "ticker": "MGL.NS",
+      "name": "MGL",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "Strategy A: EMA compressed (0.50%) + Vol dry-up (0.60x). RSI 51.37 [RSI 50\u201355]",
+      "alertLevel": "setup",
+      "currentPrice": 1091.5,
+      "ema20": 1089.54,
+      "ema50": 1084.15,
+      "emaSpread": 0.497,
+      "rsi": 51.37,
+      "rsiBucket": "RSI 50\u201355",
+      "volumeRatio": 0.602,
+      "momBucket": "Move <3%",
+      "atr": 28.03,
+      "atrStopFloor": 1049.46,
+      "ema20StopFloor": 1089.54,
+      "swingLowFloor": 1000.0,
+      "isCompressed": true,
+      "isVolumeDryUp": true,
+      "stratA_active": true,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 1178.8,
+        "boxLow": 1000.0,
+        "boxDepth": 17.88,
+        "boxDuration": 0,
+        "ceilTouches": 0,
+        "floorTouches": 0,
+        "closeViolations": 0,
+        "boxNote": "Range too narrow: 17.9% < 20.0% required"
+      },
+      "cohort": "A_ONLY",
+      "cohortLabel": "\u26a1 Strategy A \u2014 Momentum Compression",
+      "framework": "A",
+      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
+      "backtest": {
+        "btEvents": 187,
+        "btWinRate": 17.1,
+        "btProfitFactor": 0.61,
+        "btExpectancy": -1.2866,
+        "btMaxDrawdown": 31.36,
+        "btAvgMAE": 6.825,
+        "btAvgMFE": 6.909,
+        "btAvgWin": 11.761,
+        "btAvgLoss": 3.978,
+        "btMedT5": 0.305,
+        "btMedT20": -1.554,
+        "btMeetsRR": false,
+        "btNote": "187 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 187,
+            "wins": 20,
+            "losses": 167,
+            "winRate": 10.7,
+            "avgWin": 11.392,
+            "avgLoss": 2.0,
+            "profitFactor": 0.682,
+            "expectancy": -0.5671
+          },
+          "atr1_5x": {
+            "events": 187,
+            "wins": 32,
+            "losses": 155,
+            "winRate": 17.1,
+            "avgWin": 11.761,
+            "avgLoss": 3.978,
+            "profitFactor": 0.61,
+            "expectancy": -1.2866
+          },
+          "ema20": {
+            "events": 187,
+            "wins": 5,
+            "losses": 182,
+            "winRate": 2.7,
+            "avgWin": 15.609,
+            "avgLoss": 2.573,
+            "profitFactor": 0.167,
+            "expectancy": -2.0821
+          },
+          "swingLow": {
+            "events": 187,
+            "wins": 32,
+            "losses": 155,
+            "winRate": 17.1,
+            "avgWin": 11.85,
+            "avgLoss": 3.651,
+            "profitFactor": 0.67,
+            "expectancy": -1.0003
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 22,
+            "wins": 5,
+            "losses": 17,
+            "winRate": 22.7,
+            "avgWin": 10.886,
+            "avgLoss": 4.094,
+            "profitFactor": 0.782,
+            "expectancy": -0.6935
+          },
+          "RSI 40\u201350": {
+            "events": 77,
+            "wins": 17,
+            "losses": 60,
+            "winRate": 22.1,
+            "avgWin": 11.248,
+            "avgLoss": 3.506,
+            "profitFactor": 0.909,
+            "expectancy": -0.2454
+          },
+          "RSI 50\u201355": {
+            "events": 46,
+            "wins": 6,
+            "losses": 40,
+            "winRate": 13.0,
+            "avgWin": 10.478,
+            "avgLoss": 4.058,
+            "profitFactor": 0.387,
+            "expectancy": -2.1683
+          },
+          "RSI 55\u201360": {
+            "events": 22,
+            "wins": 1,
+            "losses": 21,
+            "winRate": 4.5,
+            "avgWin": 10.432,
+            "avgLoss": 4.599,
+            "profitFactor": 0.108,
+            "expectancy": -3.9226
+          },
+          "RSI 60\u201365": {
+            "events": 12,
+            "wins": 3,
+            "losses": 9,
+            "winRate": 25.0,
+            "avgWin": 19.132,
+            "avgLoss": 4.471,
+            "profitFactor": 1.426,
+            "expectancy": 1.4298
+          },
+          "RSI >65": {
+            "events": 8,
+            "wins": 0,
+            "losses": 8,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 4.68,
+            "profitFactor": 0.0,
+            "expectancy": -4.68
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 176,
+            "wins": 30,
+            "losses": 146,
+            "winRate": 17.0,
+            "avgWin": 11.866,
+            "avgLoss": 3.959,
+            "profitFactor": 0.616,
+            "expectancy": -1.2687
+          },
+          "Move 3\u20134%": {
+            "events": 9,
+            "wins": 2,
+            "losses": 7,
+            "winRate": 22.2,
+            "avgWin": 10.181,
+            "avgLoss": 4.625,
+            "profitFactor": 0.629,
+            "expectancy": -1.3381
+          },
+          "Move 4\u20135%": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.091,
+            "profitFactor": 0.0,
+            "expectancy": -3.091
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 187,
+            "wins": 32,
+            "losses": 155,
+            "winRate": 17.1,
+            "avgWin": 11.761,
+            "avgLoss": 3.978,
+            "profitFactor": 0.61,
+            "expectancy": -1.2866
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
       "ticker": "POWERGRID.NS",
       "name": "POWERGRID",
       "sector": "NSE",
@@ -10190,7 +9996,7 @@
       "emaSpread": 0.65,
       "rsi": 51.35,
       "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.962,
+      "volumeRatio": 0.963,
       "momBucket": "Move <3%",
       "atr": 7.35,
       "atrStopFloor": 253.98,
@@ -11615,200 +11421,6 @@
       "marketRegime": "positive"
     },
     {
-      "ticker": "UCOBANK.NS",
-      "name": "UCOBANK",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "Strategy A: EMA compressed (0.83%) + Vol dry-up (0.59x). RSI 50.05 [RSI 50\u201355]",
-      "alertLevel": "setup",
-      "currentPrice": 24.22,
-      "ema20": 24.34,
-      "ema50": 24.14,
-      "emaSpread": 0.829,
-      "rsi": 50.05,
-      "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.587,
-      "momBucket": "Move <3%",
-      "atr": 0.71,
-      "atrStopFloor": 23.15,
-      "ema20StopFloor": 24.34,
-      "swingLowFloor": 22.35,
-      "isCompressed": true,
-      "isVolumeDryUp": true,
-      "stratA_active": true,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 26.08,
-        "boxLow": 22.35,
-        "boxDepth": 16.69,
-        "boxDuration": 0,
-        "ceilTouches": 0,
-        "floorTouches": 0,
-        "closeViolations": 0,
-        "boxNote": "Range too narrow: 16.7% < 20.0% required"
-      },
-      "cohort": "A_ONLY",
-      "cohortLabel": "\u26a1 Strategy A \u2014 Momentum Compression",
-      "framework": "A",
-      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
-      "backtest": {
-        "btEvents": 163,
-        "btWinRate": 4.9,
-        "btProfitFactor": 0.178,
-        "btExpectancy": -2.9986,
-        "btMaxDrawdown": 19.46,
-        "btAvgMAE": 7.879,
-        "btAvgMFE": 4.667,
-        "btAvgWin": 13.195,
-        "btAvgLoss": 3.833,
-        "btMedT5": -0.843,
-        "btMedT20": -4.32,
-        "btMeetsRR": false,
-        "btNote": "163 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 163,
-            "wins": 6,
-            "losses": 157,
-            "winRate": 3.7,
-            "avgWin": 13.311,
-            "avgLoss": 2.0,
-            "profitFactor": 0.254,
-            "expectancy": -1.4335
-          },
-          "atr1_5x": {
-            "events": 163,
-            "wins": 8,
-            "losses": 155,
-            "winRate": 4.9,
-            "avgWin": 13.195,
-            "avgLoss": 3.833,
-            "profitFactor": 0.178,
-            "expectancy": -2.9986
-          },
-          "ema20": {
-            "events": 163,
-            "wins": 0,
-            "losses": 163,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.1,
-            "profitFactor": 0.0,
-            "expectancy": -2.1
-          },
-          "swingLow": {
-            "events": 163,
-            "wins": 7,
-            "losses": 156,
-            "winRate": 4.3,
-            "avgWin": 13.581,
-            "avgLoss": 3.275,
-            "profitFactor": 0.186,
-            "expectancy": -2.5502
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 19,
-            "wins": 0,
-            "losses": 19,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.943,
-            "profitFactor": 0.0,
-            "expectancy": -3.943
-          },
-          "RSI 40\u201350": {
-            "events": 85,
-            "wins": 8,
-            "losses": 77,
-            "winRate": 9.4,
-            "avgWin": 13.195,
-            "avgLoss": 3.705,
-            "profitFactor": 0.37,
-            "expectancy": -2.1164
-          },
-          "RSI 50\u201355": {
-            "events": 30,
-            "wins": 0,
-            "losses": 30,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 4.045,
-            "profitFactor": 0.0,
-            "expectancy": -4.045
-          },
-          "RSI 55\u201360": {
-            "events": 23,
-            "wins": 0,
-            "losses": 23,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.681,
-            "profitFactor": 0.0,
-            "expectancy": -3.681
-          },
-          "RSI 60\u201365": {
-            "events": 4,
-            "wins": 0,
-            "losses": 4,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 4.482,
-            "profitFactor": 0.0,
-            "expectancy": -4.482
-          },
-          "RSI >65": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 5.011,
-            "profitFactor": 0.0,
-            "expectancy": -5.011
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 162,
-            "wins": 8,
-            "losses": 154,
-            "winRate": 4.9,
-            "avgWin": 13.195,
-            "avgLoss": 3.835,
-            "profitFactor": 0.179,
-            "expectancy": -3.0005
-          },
-          "Move 3\u20134%": {
-            "events": 1,
-            "wins": 0,
-            "losses": 1,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.574,
-            "profitFactor": 0.0,
-            "expectancy": -3.574
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 163,
-            "wins": 8,
-            "losses": 155,
-            "winRate": 4.9,
-            "avgWin": 13.195,
-            "avgLoss": 3.833,
-            "profitFactor": 0.178,
-            "expectancy": -2.9986
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
       "ticker": "VBL.NS",
       "name": "VBL",
       "sector": "NSE",
@@ -12007,6 +11619,200 @@
             "avgLoss": 3.848,
             "profitFactor": 0.037,
             "expectancy": -3.6586
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
+      "ticker": "UCOBANK.NS",
+      "name": "UCOBANK",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "Strategy A: EMA compressed (0.83%) + Vol dry-up (0.59x). RSI 50.05 [RSI 50\u201355]",
+      "alertLevel": "setup",
+      "currentPrice": 24.22,
+      "ema20": 24.34,
+      "ema50": 24.14,
+      "emaSpread": 0.829,
+      "rsi": 50.05,
+      "rsiBucket": "RSI 50\u201355",
+      "volumeRatio": 0.588,
+      "momBucket": "Move <3%",
+      "atr": 0.71,
+      "atrStopFloor": 23.15,
+      "ema20StopFloor": 24.34,
+      "swingLowFloor": 22.35,
+      "isCompressed": true,
+      "isVolumeDryUp": true,
+      "stratA_active": true,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 26.08,
+        "boxLow": 22.35,
+        "boxDepth": 16.69,
+        "boxDuration": 0,
+        "ceilTouches": 0,
+        "floorTouches": 0,
+        "closeViolations": 0,
+        "boxNote": "Range too narrow: 16.7% < 20.0% required"
+      },
+      "cohort": "A_ONLY",
+      "cohortLabel": "\u26a1 Strategy A \u2014 Momentum Compression",
+      "framework": "A",
+      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
+      "backtest": {
+        "btEvents": 163,
+        "btWinRate": 4.9,
+        "btProfitFactor": 0.178,
+        "btExpectancy": -2.9986,
+        "btMaxDrawdown": 19.46,
+        "btAvgMAE": 7.879,
+        "btAvgMFE": 4.667,
+        "btAvgWin": 13.195,
+        "btAvgLoss": 3.833,
+        "btMedT5": -0.843,
+        "btMedT20": -4.32,
+        "btMeetsRR": false,
+        "btNote": "163 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 163,
+            "wins": 6,
+            "losses": 157,
+            "winRate": 3.7,
+            "avgWin": 13.311,
+            "avgLoss": 2.0,
+            "profitFactor": 0.254,
+            "expectancy": -1.4335
+          },
+          "atr1_5x": {
+            "events": 163,
+            "wins": 8,
+            "losses": 155,
+            "winRate": 4.9,
+            "avgWin": 13.195,
+            "avgLoss": 3.833,
+            "profitFactor": 0.178,
+            "expectancy": -2.9986
+          },
+          "ema20": {
+            "events": 163,
+            "wins": 0,
+            "losses": 163,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.1,
+            "profitFactor": 0.0,
+            "expectancy": -2.1
+          },
+          "swingLow": {
+            "events": 163,
+            "wins": 7,
+            "losses": 156,
+            "winRate": 4.3,
+            "avgWin": 13.581,
+            "avgLoss": 3.275,
+            "profitFactor": 0.186,
+            "expectancy": -2.5502
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 19,
+            "wins": 0,
+            "losses": 19,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.943,
+            "profitFactor": 0.0,
+            "expectancy": -3.943
+          },
+          "RSI 40\u201350": {
+            "events": 85,
+            "wins": 8,
+            "losses": 77,
+            "winRate": 9.4,
+            "avgWin": 13.195,
+            "avgLoss": 3.705,
+            "profitFactor": 0.37,
+            "expectancy": -2.1164
+          },
+          "RSI 50\u201355": {
+            "events": 30,
+            "wins": 0,
+            "losses": 30,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 4.045,
+            "profitFactor": 0.0,
+            "expectancy": -4.045
+          },
+          "RSI 55\u201360": {
+            "events": 23,
+            "wins": 0,
+            "losses": 23,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.681,
+            "profitFactor": 0.0,
+            "expectancy": -3.681
+          },
+          "RSI 60\u201365": {
+            "events": 4,
+            "wins": 0,
+            "losses": 4,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 4.482,
+            "profitFactor": 0.0,
+            "expectancy": -4.482
+          },
+          "RSI >65": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 5.011,
+            "profitFactor": 0.0,
+            "expectancy": -5.011
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 162,
+            "wins": 8,
+            "losses": 154,
+            "winRate": 4.9,
+            "avgWin": 13.195,
+            "avgLoss": 3.835,
+            "profitFactor": 0.179,
+            "expectancy": -3.0005
+          },
+          "Move 3\u20134%": {
+            "events": 1,
+            "wins": 0,
+            "losses": 1,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.574,
+            "profitFactor": 0.0,
+            "expectancy": -3.574
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 163,
+            "wins": 8,
+            "losses": 155,
+            "winRate": 4.9,
+            "avgWin": 13.195,
+            "avgLoss": 3.833,
+            "profitFactor": 0.178,
+            "expectancy": -2.9986
           }
         }
       },
@@ -14033,6 +13839,200 @@
       "marketRegime": "positive"
     },
     {
+      "ticker": "EMBASSY.NS",
+      "name": "EMBASSY",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "Strategy A: EMA compressed (0.85%) + Vol dry-up (0.27x). RSI 48.74 [RSI 40\u201350]",
+      "alertLevel": "setup",
+      "currentPrice": 420.77,
+      "ema20": 420.98,
+      "ema50": 424.57,
+      "emaSpread": 0.846,
+      "rsi": 48.74,
+      "rsiBucket": "RSI 40\u201350",
+      "volumeRatio": 0.266,
+      "momBucket": "Move <3%",
+      "atr": 5.66,
+      "atrStopFloor": 412.28,
+      "ema20StopFloor": 420.98,
+      "swingLowFloor": 407.0,
+      "isCompressed": true,
+      "isVolumeDryUp": true,
+      "stratA_active": true,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 426.4,
+        "boxLow": 407.0,
+        "boxDepth": 4.77,
+        "boxDuration": 0,
+        "ceilTouches": 0,
+        "floorTouches": 0,
+        "closeViolations": 0,
+        "boxNote": "Range too narrow: 4.8% < 20.0% required"
+      },
+      "cohort": "A_ONLY",
+      "cohortLabel": "\u26a1 Strategy A \u2014 Momentum Compression",
+      "framework": "B",
+      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
+      "backtest": {
+        "btEvents": 347,
+        "btWinRate": 0.0,
+        "btProfitFactor": 0.0,
+        "btExpectancy": -2.286,
+        "btMaxDrawdown": 10.83,
+        "btAvgMAE": 3.147,
+        "btAvgMFE": 3.611,
+        "btAvgWin": 0,
+        "btAvgLoss": 2.286,
+        "btMedT5": 0.093,
+        "btMedT20": 0.359,
+        "btMeetsRR": false,
+        "btNote": "347 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 347,
+            "wins": 0,
+            "losses": 347,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.0,
+            "profitFactor": 0.0,
+            "expectancy": -2.0
+          },
+          "atr1_5x": {
+            "events": 347,
+            "wins": 0,
+            "losses": 347,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.286,
+            "profitFactor": 0.0,
+            "expectancy": -2.286
+          },
+          "ema20": {
+            "events": 347,
+            "wins": 0,
+            "losses": 347,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 1.09,
+            "profitFactor": 0.0,
+            "expectancy": -1.09
+          },
+          "swingLow": {
+            "events": 347,
+            "wins": 0,
+            "losses": 347,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 1.98,
+            "profitFactor": 0.0,
+            "expectancy": -1.98
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 25,
+            "wins": 0,
+            "losses": 25,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.514,
+            "profitFactor": 0.0,
+            "expectancy": -2.514
+          },
+          "RSI 40\u201350": {
+            "events": 143,
+            "wins": 0,
+            "losses": 143,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.325,
+            "profitFactor": 0.0,
+            "expectancy": -2.325
+          },
+          "RSI 50\u201355": {
+            "events": 95,
+            "wins": 0,
+            "losses": 95,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.218,
+            "profitFactor": 0.0,
+            "expectancy": -2.218
+          },
+          "RSI 55\u201360": {
+            "events": 50,
+            "wins": 0,
+            "losses": 50,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.2,
+            "profitFactor": 0.0,
+            "expectancy": -2.2
+          },
+          "RSI 60\u201365": {
+            "events": 24,
+            "wins": 0,
+            "losses": 24,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.278,
+            "profitFactor": 0.0,
+            "expectancy": -2.278
+          },
+          "RSI >65": {
+            "events": 10,
+            "wins": 0,
+            "losses": 10,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.241,
+            "profitFactor": 0.0,
+            "expectancy": -2.241
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 344,
+            "wins": 0,
+            "losses": 344,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.284,
+            "profitFactor": 0.0,
+            "expectancy": -2.284
+          },
+          "Move 3\u20134%": {
+            "events": 3,
+            "wins": 0,
+            "losses": 3,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.464,
+            "profitFactor": 0.0,
+            "expectancy": -2.464
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 347,
+            "wins": 0,
+            "losses": 347,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.286,
+            "profitFactor": 0.0,
+            "expectancy": -2.286
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
       "ticker": "CHOLAHLDNG.NS",
       "name": "CHOLAHLDNG",
       "sector": "NSE",
@@ -14688,7 +14688,7 @@
       "emaSpread": 1.319,
       "rsi": 48.01,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.506,
+      "volumeRatio": 0.507,
       "momBucket": "Move <3%",
       "atr": 24.8,
       "atrStopFloor": 877.05,
@@ -14882,7 +14882,7 @@
       "emaSpread": 0.053,
       "rsi": 47.58,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.908,
+      "volumeRatio": 0.909,
       "momBucket": "Move <3%",
       "atr": 19.34,
       "atrStopFloor": 681.64,
@@ -15494,7 +15494,7 @@
       "emaSpread": 0.618,
       "rsi": 47.06,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.748,
+      "volumeRatio": 0.749,
       "momBucket": "Move <3%",
       "atr": 4.19,
       "atrStopFloor": 117.42,
@@ -16146,7 +16146,7 @@
       "emaSpread": 0.471,
       "rsi": 46.82,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.888,
+      "volumeRatio": 0.889,
       "momBucket": "Move <3%",
       "atr": 5.59,
       "atrStopFloor": 191.62,
@@ -16544,7 +16544,7 @@
       "emaSpread": 0.872,
       "rsi": 46.48,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.876,
+      "volumeRatio": 0.877,
       "momBucket": "Move <3%",
       "atr": 12.96,
       "atrStopFloor": 388.06,
@@ -18116,7 +18116,7 @@
       "emaSpread": 0.688,
       "rsi": 45.33,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.405,
+      "volumeRatio": 0.407,
       "momBucket": "Move <3%",
       "atr": 7.98,
       "atrStopFloor": 255.02,
@@ -18514,7 +18514,7 @@
       "emaSpread": 0.259,
       "rsi": 45.04,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.506,
+      "volumeRatio": 0.511,
       "momBucket": "Move <3%",
       "atr": 9.68,
       "atrStopFloor": 360.34,
@@ -18708,7 +18708,7 @@
       "emaSpread": 0.503,
       "rsi": 44.97,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.449,
+      "volumeRatio": 0.45,
       "momBucket": "Move <3%",
       "atr": 3.33,
       "atrStopFloor": 103.72,
@@ -19728,7 +19728,7 @@
       "emaSpread": 0.995,
       "rsi": 43.34,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.571,
+      "volumeRatio": 0.572,
       "momBucket": "Move <3%",
       "atr": 1.32,
       "atrStopFloor": 77.51,
@@ -20360,7 +20360,7 @@
       "emaSpread": 0.804,
       "rsi": 42.24,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.59,
+      "volumeRatio": 0.591,
       "momBucket": "Move <3%",
       "atr": 0.99,
       "atrStopFloor": 28.55,
@@ -21410,7 +21410,7 @@
       "emaSpread": 0.145,
       "rsi": 41.63,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.77,
+      "volumeRatio": 0.771,
       "momBucket": "Move <3%",
       "atr": 16.11,
       "atrStopFloor": 388.78,
@@ -21614,7 +21614,7 @@
       "emaSpread": 0.553,
       "rsi": 41.29,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.602,
+      "volumeRatio": 0.603,
       "momBucket": "Move <3%",
       "atr": 5.59,
       "atrStopFloor": 141.94,
@@ -22430,7 +22430,7 @@
       "emaSpread": 0.108,
       "rsi": 39.84,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.402,
+      "volumeRatio": 0.403,
       "momBucket": "Move <3%",
       "atr": 11.24,
       "atrStopFloor": 273.89,
@@ -24276,7 +24276,7 @@
       "emaSpread": 6.228,
       "rsi": 76.2,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 0.532,
+      "volumeRatio": 0.533,
       "momBucket": "Move <3%",
       "atr": 68.78,
       "atrStopFloor": 2828.83,
@@ -24878,7 +24878,7 @@
       "emaSpread": 6.55,
       "rsi": 68.12,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 0.897,
+      "volumeRatio": 0.898,
       "momBucket": "Move 3\u20134%",
       "atr": 152.76,
       "atrStopFloor": 3840.85,
@@ -25704,7 +25704,7 @@
       "emaSpread": 2.94,
       "rsi": 38.37,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.253,
+      "volumeRatio": 0.254,
       "momBucket": "Move <3%",
       "atr": 1.63,
       "atrStopFloor": 29.71,
@@ -25918,7 +25918,7 @@
       "emaSpread": 1.968,
       "rsi": 32.37,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.564,
+      "volumeRatio": 0.565,
       "momBucket": "Move <3%",
       "atr": 46.49,
       "atrStopFloor": 1210.16,
@@ -26346,7 +26346,7 @@
       "emaSpread": 1.491,
       "rsi": 66.29,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 0.407,
+      "volumeRatio": 0.408,
       "momBucket": "Move <3%",
       "atr": 109.39,
       "atrStopFloor": 4902.92,
@@ -27142,7 +27142,7 @@
       "emaSpread": 9.792,
       "rsi": 78.1,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 1.112,
+      "volumeRatio": 1.113,
       "momBucket": "Move <3%",
       "atr": 22.12,
       "atrStopFloor": 466.97,
@@ -29232,7 +29232,7 @@
       "emaSpread": 5.6,
       "rsi": 73.01,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 1.189,
+      "volumeRatio": 1.19,
       "momBucket": "Move <3%",
       "atr": 6.41,
       "atrStopFloor": 189.13,
@@ -29426,7 +29426,7 @@
       "emaSpread": 3.849,
       "rsi": 72.07,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 0.956,
+      "volumeRatio": 0.957,
       "momBucket": "Move <3%",
       "atr": 72.09,
       "atrStopFloor": 1826.46,
@@ -29640,7 +29640,7 @@
       "emaSpread": 3.709,
       "rsi": 71.67,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 1.033,
+      "volumeRatio": 1.034,
       "momBucket": "Move 5\u20136%",
       "atr": 34.08,
       "atrStopFloor": 1058.88,
@@ -30456,7 +30456,7 @@
       "emaSpread": 4.769,
       "rsi": 70.93,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 0.433,
+      "volumeRatio": 0.434,
       "momBucket": "Move <3%",
       "atr": 89.27,
       "atrStopFloor": 2240.09,
@@ -31312,7 +31312,7 @@
       "emaSpread": 2.893,
       "rsi": 70.2,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 0.679,
+      "volumeRatio": 0.68,
       "momBucket": "Move 3\u20134%",
       "atr": 206.57,
       "atrStopFloor": 9074.14,
@@ -32138,7 +32138,7 @@
       "emaSpread": 2.919,
       "rsi": 69.35,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 1.668,
+      "volumeRatio": 1.669,
       "momBucket": "Move 3\u20134%",
       "atr": 53.44,
       "atrStopFloor": 1971.35,
@@ -32536,7 +32536,7 @@
       "emaSpread": 6.628,
       "rsi": 69.15,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 1.233,
+      "volumeRatio": 1.234,
       "momBucket": "Move <3%",
       "atr": 134.84,
       "atrStopFloor": 3987.74,
@@ -33138,7 +33138,7 @@
       "emaSpread": 6.84,
       "rsi": 68.9,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 0.683,
+      "volumeRatio": 0.684,
       "momBucket": "Move <3%",
       "atr": 41.65,
       "atrStopFloor": 1185.52,
@@ -35148,7 +35148,7 @@
       "emaSpread": 2.967,
       "rsi": 67.27,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 7.656,
+      "volumeRatio": 7.657,
       "momBucket": "Move 6\u20138%",
       "atr": 20.27,
       "atrStopFloor": 490.05,
@@ -35352,7 +35352,7 @@
       "emaSpread": 5.44,
       "rsi": 67.2,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 1.262,
+      "volumeRatio": 1.263,
       "momBucket": "Move <3%",
       "atr": 9.32,
       "atrStopFloor": 238.56,
@@ -35566,7 +35566,7 @@
       "emaSpread": 4.889,
       "rsi": 67.16,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 0.638,
+      "volumeRatio": 0.639,
       "momBucket": "Move <3%",
       "atr": 79.21,
       "atrStopFloor": 1806.48,
@@ -35954,7 +35954,7 @@
       "emaSpread": 5.165,
       "rsi": 66.69,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 1.046,
+      "volumeRatio": 1.047,
       "momBucket": "Move <3%",
       "atr": 128.66,
       "atrStopFloor": 3885.61,
@@ -36342,7 +36342,7 @@
       "emaSpread": 6.5,
       "rsi": 66.62,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 0.729,
+      "volumeRatio": 0.73,
       "momBucket": "Move <3%",
       "atr": 45.59,
       "atrStopFloor": 1295.91,
@@ -37098,7 +37098,7 @@
       "emaSpread": 3.452,
       "rsi": 66.12,
       "rsiBucket": "RSI >65",
-      "volumeRatio": 12.587,
+      "volumeRatio": 12.588,
       "momBucket": "Move 4\u20135%",
       "atr": 7.21,
       "atrStopFloor": 196.17,
@@ -38282,7 +38282,7 @@
       "emaSpread": 7.682,
       "rsi": 64.96,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 0.389,
+      "volumeRatio": 0.391,
       "momBucket": "Move <3%",
       "atr": 89.31,
       "atrStopFloor": 2419.03,
@@ -38690,7 +38690,7 @@
       "emaSpread": 2.603,
       "rsi": 64.85,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 0.766,
+      "volumeRatio": 0.767,
       "momBucket": "Move <3%",
       "atr": 48.01,
       "atrStopFloor": 1574.99,
@@ -38914,7 +38914,7 @@
       "emaSpread": 0.162,
       "rsi": 64.84,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 4.215,
+      "volumeRatio": 4.216,
       "momBucket": "Move >8%",
       "atr": 25.76,
       "atrStopFloor": 834.11,
@@ -41994,7 +41994,7 @@
       "emaSpread": 3.632,
       "rsi": 63.47,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 0.429,
+      "volumeRatio": 0.43,
       "momBucket": "Move <3%",
       "atr": 131.63,
       "atrStopFloor": 4132.46,
@@ -43566,7 +43566,7 @@
       "emaSpread": 5.533,
       "rsi": 62.83,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 0.776,
+      "volumeRatio": 0.777,
       "momBucket": "Move <3%",
       "atr": 5.54,
       "atrStopFloor": 152.68,
@@ -43780,7 +43780,7 @@
       "emaSpread": 5.478,
       "rsi": 62.69,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 0.777,
+      "volumeRatio": 0.779,
       "momBucket": "Move <3%",
       "atr": 39.67,
       "atrStopFloor": 1583.49,
@@ -43964,7 +43964,7 @@
       "emaSpread": 3.835,
       "rsi": 62.55,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 0.679,
+      "volumeRatio": 0.68,
       "momBucket": "Move <3%",
       "atr": 35.66,
       "atrStopFloor": 1354.01,
@@ -44984,7 +44984,7 @@
       "emaSpread": 1.679,
       "rsi": 62.02,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 1.01,
+      "volumeRatio": 1.011,
       "momBucket": "Move <3%",
       "atr": 11.08,
       "atrStopFloor": 358.28,
@@ -45606,7 +45606,7 @@
       "emaSpread": 4.772,
       "rsi": 61.79,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 0.783,
+      "volumeRatio": 0.784,
       "momBucket": "Move <3%",
       "atr": 10.24,
       "atrStopFloor": 360.59,
@@ -47091,210 +47091,6 @@
       "marketRegime": "positive"
     },
     {
-      "ticker": "FLUOROCHEM.NS",
-      "name": "FLUOROCHEM",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "No signal. EMA spread 2.93% | RSI 60.97",
-      "alertLevel": "normal",
-      "currentPrice": 4981.9,
-      "ema20": 4775.99,
-      "ema50": 4639.92,
-      "emaSpread": 2.933,
-      "rsi": 60.97,
-      "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 0.777,
-      "momBucket": "Move <3%",
-      "atr": 162.54,
-      "atrStopFloor": 4738.09,
-      "ema20StopFloor": 4775.99,
-      "swingLowFloor": 4345.7,
-      "isCompressed": false,
-      "isVolumeDryUp": true,
-      "stratA_active": false,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 5018.9,
-        "boxLow": 4345.7,
-        "boxDepth": 15.49,
-        "boxDuration": 0,
-        "ceilTouches": 0,
-        "floorTouches": 0,
-        "closeViolations": 0,
-        "boxNote": "Range too narrow: 15.5% < 20.0% required"
-      },
-      "cohort": "NONE",
-      "cohortLabel": "No convergence signal",
-      "framework": "A",
-      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
-      "backtest": {
-        "btEvents": 182,
-        "btWinRate": 14.8,
-        "btProfitFactor": 0.502,
-        "btExpectancy": -1.7392,
-        "btMaxDrawdown": 24.6,
-        "btAvgMAE": 9.174,
-        "btAvgMFE": 7.301,
-        "btAvgWin": 11.782,
-        "btAvgLoss": 4.088,
-        "btMedT5": -0.654,
-        "btMedT20": -0.208,
-        "btMeetsRR": false,
-        "btNote": "182 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 182,
-            "wins": 14,
-            "losses": 168,
-            "winRate": 7.7,
-            "avgWin": 11.114,
-            "avgLoss": 2.0,
-            "profitFactor": 0.463,
-            "expectancy": -0.9902
-          },
-          "atr1_5x": {
-            "events": 182,
-            "wins": 27,
-            "losses": 155,
-            "winRate": 14.8,
-            "avgWin": 11.782,
-            "avgLoss": 4.088,
-            "profitFactor": 0.502,
-            "expectancy": -1.7392
-          },
-          "ema20": {
-            "events": 182,
-            "wins": 4,
-            "losses": 178,
-            "winRate": 2.2,
-            "avgWin": 11.422,
-            "avgLoss": 2.63,
-            "profitFactor": 0.098,
-            "expectancy": -2.3209
-          },
-          "swingLow": {
-            "events": 182,
-            "wins": 22,
-            "losses": 160,
-            "winRate": 12.1,
-            "avgWin": 11.473,
-            "avgLoss": 3.807,
-            "profitFactor": 0.414,
-            "expectancy": -1.9581
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 35,
-            "wins": 9,
-            "losses": 26,
-            "winRate": 25.7,
-            "avgWin": 11.416,
-            "avgLoss": 4.825,
-            "profitFactor": 0.819,
-            "expectancy": -0.6511
-          },
-          "RSI 40\u201350": {
-            "events": 62,
-            "wins": 13,
-            "losses": 49,
-            "winRate": 21.0,
-            "avgWin": 12.142,
-            "avgLoss": 3.698,
-            "profitFactor": 0.871,
-            "expectancy": -0.3716
-          },
-          "RSI 50\u201355": {
-            "events": 34,
-            "wins": 0,
-            "losses": 34,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.803,
-            "profitFactor": 0.0,
-            "expectancy": -3.803
-          },
-          "RSI 55\u201360": {
-            "events": 29,
-            "wins": 5,
-            "losses": 24,
-            "winRate": 17.2,
-            "avgWin": 11.504,
-            "avgLoss": 4.21,
-            "profitFactor": 0.569,
-            "expectancy": -1.5072
-          },
-          "RSI 60\u201365": {
-            "events": 18,
-            "wins": 0,
-            "losses": 18,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 4.33,
-            "profitFactor": 0.0,
-            "expectancy": -4.33
-          },
-          "RSI >65": {
-            "events": 4,
-            "wins": 0,
-            "losses": 4,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 4.665,
-            "profitFactor": 0.0,
-            "expectancy": -4.665
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 177,
-            "wins": 26,
-            "losses": 151,
-            "winRate": 14.7,
-            "avgWin": 11.829,
-            "avgLoss": 4.067,
-            "profitFactor": 0.501,
-            "expectancy": -1.7303
-          },
-          "Move 3\u20134%": {
-            "events": 3,
-            "wins": 1,
-            "losses": 2,
-            "winRate": 33.3,
-            "avgWin": 10.57,
-            "avgLoss": 6.051,
-            "profitFactor": 0.873,
-            "expectancy": -0.5162
-          },
-          "Move 4\u20135%": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.651,
-            "profitFactor": 0.0,
-            "expectancy": -3.651
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 182,
-            "wins": 27,
-            "losses": 155,
-            "winRate": 14.8,
-            "avgWin": 11.782,
-            "avgLoss": 4.088,
-            "profitFactor": 0.502,
-            "expectancy": -1.7392
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
       "ticker": "BANKBARODA.NS",
       "name": "BANKBARODA",
       "sector": "NSE",
@@ -47493,6 +47289,210 @@
             "avgLoss": 3.479,
             "profitFactor": 0.793,
             "expectancy": -0.5783
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
+      "ticker": "FLUOROCHEM.NS",
+      "name": "FLUOROCHEM",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "No signal. EMA spread 2.93% | RSI 60.97",
+      "alertLevel": "normal",
+      "currentPrice": 4981.9,
+      "ema20": 4775.99,
+      "ema50": 4639.92,
+      "emaSpread": 2.933,
+      "rsi": 60.97,
+      "rsiBucket": "RSI 60\u201365",
+      "volumeRatio": 0.777,
+      "momBucket": "Move <3%",
+      "atr": 162.54,
+      "atrStopFloor": 4738.09,
+      "ema20StopFloor": 4775.99,
+      "swingLowFloor": 4345.7,
+      "isCompressed": false,
+      "isVolumeDryUp": true,
+      "stratA_active": false,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 5018.9,
+        "boxLow": 4345.7,
+        "boxDepth": 15.49,
+        "boxDuration": 0,
+        "ceilTouches": 0,
+        "floorTouches": 0,
+        "closeViolations": 0,
+        "boxNote": "Range too narrow: 15.5% < 20.0% required"
+      },
+      "cohort": "NONE",
+      "cohortLabel": "No convergence signal",
+      "framework": "A",
+      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
+      "backtest": {
+        "btEvents": 182,
+        "btWinRate": 14.8,
+        "btProfitFactor": 0.502,
+        "btExpectancy": -1.7392,
+        "btMaxDrawdown": 24.6,
+        "btAvgMAE": 9.174,
+        "btAvgMFE": 7.301,
+        "btAvgWin": 11.782,
+        "btAvgLoss": 4.088,
+        "btMedT5": -0.654,
+        "btMedT20": -0.208,
+        "btMeetsRR": false,
+        "btNote": "182 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 182,
+            "wins": 14,
+            "losses": 168,
+            "winRate": 7.7,
+            "avgWin": 11.114,
+            "avgLoss": 2.0,
+            "profitFactor": 0.463,
+            "expectancy": -0.9902
+          },
+          "atr1_5x": {
+            "events": 182,
+            "wins": 27,
+            "losses": 155,
+            "winRate": 14.8,
+            "avgWin": 11.782,
+            "avgLoss": 4.088,
+            "profitFactor": 0.502,
+            "expectancy": -1.7392
+          },
+          "ema20": {
+            "events": 182,
+            "wins": 4,
+            "losses": 178,
+            "winRate": 2.2,
+            "avgWin": 11.422,
+            "avgLoss": 2.63,
+            "profitFactor": 0.098,
+            "expectancy": -2.3209
+          },
+          "swingLow": {
+            "events": 182,
+            "wins": 22,
+            "losses": 160,
+            "winRate": 12.1,
+            "avgWin": 11.473,
+            "avgLoss": 3.807,
+            "profitFactor": 0.414,
+            "expectancy": -1.9581
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 35,
+            "wins": 9,
+            "losses": 26,
+            "winRate": 25.7,
+            "avgWin": 11.416,
+            "avgLoss": 4.825,
+            "profitFactor": 0.819,
+            "expectancy": -0.6511
+          },
+          "RSI 40\u201350": {
+            "events": 62,
+            "wins": 13,
+            "losses": 49,
+            "winRate": 21.0,
+            "avgWin": 12.142,
+            "avgLoss": 3.698,
+            "profitFactor": 0.871,
+            "expectancy": -0.3716
+          },
+          "RSI 50\u201355": {
+            "events": 34,
+            "wins": 0,
+            "losses": 34,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.803,
+            "profitFactor": 0.0,
+            "expectancy": -3.803
+          },
+          "RSI 55\u201360": {
+            "events": 29,
+            "wins": 5,
+            "losses": 24,
+            "winRate": 17.2,
+            "avgWin": 11.504,
+            "avgLoss": 4.21,
+            "profitFactor": 0.569,
+            "expectancy": -1.5072
+          },
+          "RSI 60\u201365": {
+            "events": 18,
+            "wins": 0,
+            "losses": 18,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 4.33,
+            "profitFactor": 0.0,
+            "expectancy": -4.33
+          },
+          "RSI >65": {
+            "events": 4,
+            "wins": 0,
+            "losses": 4,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 4.665,
+            "profitFactor": 0.0,
+            "expectancy": -4.665
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 177,
+            "wins": 26,
+            "losses": 151,
+            "winRate": 14.7,
+            "avgWin": 11.829,
+            "avgLoss": 4.067,
+            "profitFactor": 0.501,
+            "expectancy": -1.7303
+          },
+          "Move 3\u20134%": {
+            "events": 3,
+            "wins": 1,
+            "losses": 2,
+            "winRate": 33.3,
+            "avgWin": 10.57,
+            "avgLoss": 6.051,
+            "profitFactor": 0.873,
+            "expectancy": -0.5162
+          },
+          "Move 4\u20135%": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.651,
+            "profitFactor": 0.0,
+            "expectancy": -3.651
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 182,
+            "wins": 27,
+            "losses": 155,
+            "winRate": 14.8,
+            "avgWin": 11.782,
+            "avgLoss": 4.088,
+            "profitFactor": 0.502,
+            "expectancy": -1.7392
           }
         }
       },
@@ -48706,7 +48706,7 @@
       "emaSpread": 3.198,
       "rsi": 60.51,
       "rsiBucket": "RSI 60\u201365",
-      "volumeRatio": 1.102,
+      "volumeRatio": 1.103,
       "momBucket": "Move <3%",
       "atr": 3.98,
       "atrStopFloor": 183.99,
@@ -50378,7 +50378,7 @@
       "emaSpread": 1.92,
       "rsi": 59.24,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 1.159,
+      "volumeRatio": 1.16,
       "momBucket": "Move <3%",
       "atr": 65.01,
       "atrStopFloor": 2126.99,
@@ -51194,7 +51194,7 @@
       "emaSpread": 4.09,
       "rsi": 58.9,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 1.577,
+      "volumeRatio": 1.578,
       "momBucket": "Move 4\u20135%",
       "atr": 535.79,
       "atrStopFloor": 14897.32,
@@ -51388,7 +51388,7 @@
       "emaSpread": 3.136,
       "rsi": 58.87,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 1.175,
+      "volumeRatio": 1.176,
       "momBucket": "Move <3%",
       "atr": 444.14,
       "atrStopFloor": 11389.79,
@@ -51602,7 +51602,7 @@
       "emaSpread": 1.522,
       "rsi": 58.59,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.613,
+      "volumeRatio": 0.614,
       "momBucket": "Move <3%",
       "atr": 61.1,
       "atrStopFloor": 2495.15,
@@ -51786,7 +51786,7 @@
       "emaSpread": 2.618,
       "rsi": 58.53,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 2.346,
+      "volumeRatio": 2.348,
       "momBucket": "Move <3%",
       "atr": 49.11,
       "atrStopFloor": 1395.73,
@@ -52111,210 +52111,6 @@
       "marketRegime": "positive"
     },
     {
-      "ticker": "ADANIPORTS.NS",
-      "name": "ADANIPORTS",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "No signal. EMA spread 2.47% | RSI 58.35",
-      "alertLevel": "normal",
-      "currentPrice": 1921.9,
-      "ema20": 1887.22,
-      "ema50": 1841.79,
-      "emaSpread": 2.467,
-      "rsi": 58.35,
-      "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.628,
-      "momBucket": "Move <3%",
-      "atr": 40.82,
-      "atrStopFloor": 1860.67,
-      "ema20StopFloor": 1887.22,
-      "swingLowFloor": 1843.7,
-      "isCompressed": false,
-      "isVolumeDryUp": true,
-      "stratA_active": false,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 1979.0,
-        "boxLow": 1843.7,
-        "boxDepth": 7.34,
-        "boxDuration": 0,
-        "ceilTouches": 0,
-        "floorTouches": 0,
-        "closeViolations": 0,
-        "boxNote": "Range too narrow: 7.3% < 20.0% required"
-      },
-      "cohort": "NONE",
-      "cohortLabel": "No convergence signal",
-      "framework": "A",
-      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
-      "backtest": {
-        "btEvents": 136,
-        "btWinRate": 14.7,
-        "btProfitFactor": 0.721,
-        "btExpectancy": -0.6966,
-        "btMaxDrawdown": 13.46,
-        "btAvgMAE": 5.866,
-        "btAvgMFE": 7.171,
-        "btAvgWin": 12.205,
-        "btAvgLoss": 2.92,
-        "btMedT5": 0.159,
-        "btMedT20": 2.681,
-        "btMeetsRR": false,
-        "btNote": "136 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 136,
-            "wins": 12,
-            "losses": 124,
-            "winRate": 8.8,
-            "avgWin": 12.363,
-            "avgLoss": 2.0,
-            "profitFactor": 0.598,
-            "expectancy": -0.7361
-          },
-          "atr1_5x": {
-            "events": 136,
-            "wins": 20,
-            "losses": 116,
-            "winRate": 14.7,
-            "avgWin": 12.205,
-            "avgLoss": 2.92,
-            "profitFactor": 0.721,
-            "expectancy": -0.6966
-          },
-          "ema20": {
-            "events": 136,
-            "wins": 6,
-            "losses": 130,
-            "winRate": 4.4,
-            "avgWin": 14.524,
-            "avgLoss": 1.727,
-            "profitFactor": 0.388,
-            "expectancy": -1.012
-          },
-          "swingLow": {
-            "events": 136,
-            "wins": 25,
-            "losses": 111,
-            "winRate": 18.4,
-            "avgWin": 12.351,
-            "avgLoss": 2.335,
-            "profitFactor": 1.192,
-            "expectancy": 0.3672
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 20,
-            "wins": 3,
-            "losses": 17,
-            "winRate": 15.0,
-            "avgWin": 11.446,
-            "avgLoss": 2.822,
-            "profitFactor": 0.716,
-            "expectancy": -0.6818
-          },
-          "RSI 40\u201350": {
-            "events": 54,
-            "wins": 8,
-            "losses": 46,
-            "winRate": 14.8,
-            "avgWin": 11.405,
-            "avgLoss": 2.898,
-            "profitFactor": 0.684,
-            "expectancy": -0.7812
-          },
-          "RSI 50\u201355": {
-            "events": 25,
-            "wins": 4,
-            "losses": 21,
-            "winRate": 16.0,
-            "avgWin": 10.416,
-            "avgLoss": 2.287,
-            "profitFactor": 0.868,
-            "expectancy": -0.2545
-          },
-          "RSI 55\u201360": {
-            "events": 15,
-            "wins": 3,
-            "losses": 12,
-            "winRate": 20.0,
-            "avgWin": 18.654,
-            "avgLoss": 3.209,
-            "profitFactor": 1.453,
-            "expectancy": 1.1636
-          },
-          "RSI 60\u201365": {
-            "events": 19,
-            "wins": 1,
-            "losses": 18,
-            "winRate": 5.3,
-            "avgWin": 10.479,
-            "avgLoss": 3.577,
-            "profitFactor": 0.163,
-            "expectancy": -2.832
-          },
-          "RSI >65": {
-            "events": 3,
-            "wins": 1,
-            "losses": 2,
-            "winRate": 33.3,
-            "avgWin": 10.403,
-            "avgLoss": 3.261,
-            "profitFactor": 1.595,
-            "expectancy": 1.2891
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 134,
-            "wins": 19,
-            "losses": 115,
-            "winRate": 14.2,
-            "avgWin": 12.295,
-            "avgLoss": 2.909,
-            "profitFactor": 0.698,
-            "expectancy": -0.75
-          },
-          "Move 3\u20134%": {
-            "events": 1,
-            "wins": 1,
-            "losses": 0,
-            "winRate": 100.0,
-            "avgWin": 10.483,
-            "avgLoss": 0,
-            "profitFactor": null,
-            "expectancy": 10.483
-          },
-          "Move 4\u20135%": {
-            "events": 1,
-            "wins": 0,
-            "losses": 1,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 4.24,
-            "profitFactor": 0.0,
-            "expectancy": -4.24
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 136,
-            "wins": 20,
-            "losses": 116,
-            "winRate": 14.7,
-            "avgWin": 12.205,
-            "avgLoss": 2.92,
-            "profitFactor": 0.721,
-            "expectancy": -0.6966
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
       "ticker": "360ONE.NS",
       "name": "360ONE",
       "sector": "NSE",
@@ -52529,6 +52325,210 @@
       "marketRegime": "positive"
     },
     {
+      "ticker": "ADANIPORTS.NS",
+      "name": "ADANIPORTS",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "No signal. EMA spread 2.47% | RSI 58.35",
+      "alertLevel": "normal",
+      "currentPrice": 1921.9,
+      "ema20": 1887.22,
+      "ema50": 1841.79,
+      "emaSpread": 2.467,
+      "rsi": 58.35,
+      "rsiBucket": "RSI 55\u201360",
+      "volumeRatio": 0.628,
+      "momBucket": "Move <3%",
+      "atr": 40.82,
+      "atrStopFloor": 1860.67,
+      "ema20StopFloor": 1887.22,
+      "swingLowFloor": 1843.7,
+      "isCompressed": false,
+      "isVolumeDryUp": true,
+      "stratA_active": false,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 1979.0,
+        "boxLow": 1843.7,
+        "boxDepth": 7.34,
+        "boxDuration": 0,
+        "ceilTouches": 0,
+        "floorTouches": 0,
+        "closeViolations": 0,
+        "boxNote": "Range too narrow: 7.3% < 20.0% required"
+      },
+      "cohort": "NONE",
+      "cohortLabel": "No convergence signal",
+      "framework": "A",
+      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
+      "backtest": {
+        "btEvents": 136,
+        "btWinRate": 14.7,
+        "btProfitFactor": 0.721,
+        "btExpectancy": -0.6966,
+        "btMaxDrawdown": 13.46,
+        "btAvgMAE": 5.866,
+        "btAvgMFE": 7.171,
+        "btAvgWin": 12.205,
+        "btAvgLoss": 2.92,
+        "btMedT5": 0.159,
+        "btMedT20": 2.681,
+        "btMeetsRR": false,
+        "btNote": "136 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 136,
+            "wins": 12,
+            "losses": 124,
+            "winRate": 8.8,
+            "avgWin": 12.363,
+            "avgLoss": 2.0,
+            "profitFactor": 0.598,
+            "expectancy": -0.7361
+          },
+          "atr1_5x": {
+            "events": 136,
+            "wins": 20,
+            "losses": 116,
+            "winRate": 14.7,
+            "avgWin": 12.205,
+            "avgLoss": 2.92,
+            "profitFactor": 0.721,
+            "expectancy": -0.6966
+          },
+          "ema20": {
+            "events": 136,
+            "wins": 6,
+            "losses": 130,
+            "winRate": 4.4,
+            "avgWin": 14.524,
+            "avgLoss": 1.727,
+            "profitFactor": 0.388,
+            "expectancy": -1.012
+          },
+          "swingLow": {
+            "events": 136,
+            "wins": 25,
+            "losses": 111,
+            "winRate": 18.4,
+            "avgWin": 12.351,
+            "avgLoss": 2.335,
+            "profitFactor": 1.192,
+            "expectancy": 0.3672
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 20,
+            "wins": 3,
+            "losses": 17,
+            "winRate": 15.0,
+            "avgWin": 11.446,
+            "avgLoss": 2.822,
+            "profitFactor": 0.716,
+            "expectancy": -0.6818
+          },
+          "RSI 40\u201350": {
+            "events": 54,
+            "wins": 8,
+            "losses": 46,
+            "winRate": 14.8,
+            "avgWin": 11.405,
+            "avgLoss": 2.898,
+            "profitFactor": 0.684,
+            "expectancy": -0.7812
+          },
+          "RSI 50\u201355": {
+            "events": 25,
+            "wins": 4,
+            "losses": 21,
+            "winRate": 16.0,
+            "avgWin": 10.416,
+            "avgLoss": 2.287,
+            "profitFactor": 0.868,
+            "expectancy": -0.2545
+          },
+          "RSI 55\u201360": {
+            "events": 15,
+            "wins": 3,
+            "losses": 12,
+            "winRate": 20.0,
+            "avgWin": 18.654,
+            "avgLoss": 3.209,
+            "profitFactor": 1.453,
+            "expectancy": 1.1636
+          },
+          "RSI 60\u201365": {
+            "events": 19,
+            "wins": 1,
+            "losses": 18,
+            "winRate": 5.3,
+            "avgWin": 10.479,
+            "avgLoss": 3.577,
+            "profitFactor": 0.163,
+            "expectancy": -2.832
+          },
+          "RSI >65": {
+            "events": 3,
+            "wins": 1,
+            "losses": 2,
+            "winRate": 33.3,
+            "avgWin": 10.403,
+            "avgLoss": 3.261,
+            "profitFactor": 1.595,
+            "expectancy": 1.2891
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 134,
+            "wins": 19,
+            "losses": 115,
+            "winRate": 14.2,
+            "avgWin": 12.295,
+            "avgLoss": 2.909,
+            "profitFactor": 0.698,
+            "expectancy": -0.75
+          },
+          "Move 3\u20134%": {
+            "events": 1,
+            "wins": 1,
+            "losses": 0,
+            "winRate": 100.0,
+            "avgWin": 10.483,
+            "avgLoss": 0,
+            "profitFactor": null,
+            "expectancy": 10.483
+          },
+          "Move 4\u20135%": {
+            "events": 1,
+            "wins": 0,
+            "losses": 1,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 4.24,
+            "profitFactor": 0.0,
+            "expectancy": -4.24
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 136,
+            "wins": 20,
+            "losses": 116,
+            "winRate": 14.7,
+            "avgWin": 12.205,
+            "avgLoss": 2.92,
+            "profitFactor": 0.721,
+            "expectancy": -0.6966
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
       "ticker": "ITC.NS",
       "name": "ITC",
       "sector": "NSE",
@@ -52542,7 +52542,7 @@
       "emaSpread": 4.133,
       "rsi": 58.32,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.799,
+      "volumeRatio": 0.807,
       "momBucket": "Move <3%",
       "atr": 6.58,
       "atrStopFloor": 289.13,
@@ -53124,7 +53124,7 @@
       "emaSpread": 1.09,
       "rsi": 57.81,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 2.462,
+      "volumeRatio": 2.463,
       "momBucket": "Move <3%",
       "atr": 36.61,
       "atrStopFloor": 1538.78,
@@ -53542,7 +53542,7 @@
       "emaSpread": 4.078,
       "rsi": 57.69,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.669,
+      "volumeRatio": 0.67,
       "momBucket": "Move <3%",
       "atr": 20.01,
       "atrStopFloor": 564.24,
@@ -53937,6 +53937,200 @@
       "marketRegime": "positive"
     },
     {
+      "ticker": "BHARATFORG.NS",
+      "name": "BHARATFORG",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "No signal. EMA spread 2.32% | RSI 57.6",
+      "alertLevel": "normal",
+      "currentPrice": 1830.0,
+      "ema20": 1773.08,
+      "ema50": 1815.27,
+      "emaSpread": 2.324,
+      "rsi": 57.6,
+      "rsiBucket": "RSI 55\u201360",
+      "volumeRatio": 0.937,
+      "momBucket": "Move <3%",
+      "atr": 48.86,
+      "atrStopFloor": 1756.7,
+      "ema20StopFloor": 1773.08,
+      "swingLowFloor": 1680.1,
+      "isCompressed": false,
+      "isVolumeDryUp": true,
+      "stratA_active": false,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 1884.7,
+        "boxLow": 1680.1,
+        "boxDepth": 12.18,
+        "boxDuration": 0,
+        "ceilTouches": 0,
+        "floorTouches": 0,
+        "closeViolations": 0,
+        "boxNote": "Range too narrow: 12.2% < 20.0% required"
+      },
+      "cohort": "NONE",
+      "cohortLabel": "No convergence signal",
+      "framework": "A",
+      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
+      "backtest": {
+        "btEvents": 88,
+        "btWinRate": 27.3,
+        "btProfitFactor": 1.343,
+        "btExpectancy": 0.8937,
+        "btMaxDrawdown": 20.28,
+        "btAvgMAE": 5.807,
+        "btAvgMFE": 7.513,
+        "btAvgWin": 12.754,
+        "btAvgLoss": 3.56,
+        "btMedT5": -0.392,
+        "btMedT20": -1.573,
+        "btMeetsRR": false,
+        "btNote": "88 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 88,
+            "wins": 19,
+            "losses": 69,
+            "winRate": 21.6,
+            "avgWin": 13.106,
+            "avgLoss": 2.0,
+            "profitFactor": 1.804,
+            "expectancy": 1.2629
+          },
+          "atr1_5x": {
+            "events": 88,
+            "wins": 24,
+            "losses": 64,
+            "winRate": 27.3,
+            "avgWin": 12.754,
+            "avgLoss": 3.56,
+            "profitFactor": 1.343,
+            "expectancy": 0.8937
+          },
+          "ema20": {
+            "events": 88,
+            "wins": 14,
+            "losses": 74,
+            "winRate": 15.9,
+            "avgWin": 13.435,
+            "avgLoss": 1.836,
+            "profitFactor": 1.384,
+            "expectancy": 0.5921
+          },
+          "swingLow": {
+            "events": 88,
+            "wins": 24,
+            "losses": 64,
+            "winRate": 27.3,
+            "avgWin": 12.754,
+            "avgLoss": 2.595,
+            "profitFactor": 1.843,
+            "expectancy": 1.5953
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 8,
+            "wins": 0,
+            "losses": 8,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.84,
+            "profitFactor": 0.0,
+            "expectancy": -3.84
+          },
+          "RSI 40\u201350": {
+            "events": 40,
+            "wins": 5,
+            "losses": 35,
+            "winRate": 12.5,
+            "avgWin": 10.882,
+            "avgLoss": 3.42,
+            "profitFactor": 0.455,
+            "expectancy": -1.6322
+          },
+          "RSI 50\u201355": {
+            "events": 24,
+            "wins": 10,
+            "losses": 14,
+            "winRate": 41.7,
+            "avgWin": 12.697,
+            "avgLoss": 3.98,
+            "profitFactor": 2.278,
+            "expectancy": 2.9743
+          },
+          "RSI 55\u201360": {
+            "events": 8,
+            "wins": 6,
+            "losses": 2,
+            "winRate": 75.0,
+            "avgWin": 12.305,
+            "avgLoss": 2.615,
+            "profitFactor": 14.119,
+            "expectancy": 8.575
+          },
+          "RSI 60\u201365": {
+            "events": 6,
+            "wins": 3,
+            "losses": 3,
+            "winRate": 50.0,
+            "avgWin": 16.964,
+            "avgLoss": 3.145,
+            "profitFactor": 5.394,
+            "expectancy": 6.9095
+          },
+          "RSI >65": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.528,
+            "profitFactor": 0.0,
+            "expectancy": -3.528
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 86,
+            "wins": 24,
+            "losses": 62,
+            "winRate": 27.9,
+            "avgWin": 12.754,
+            "avgLoss": 3.593,
+            "profitFactor": 1.374,
+            "expectancy": 0.9678
+          },
+          "Move 3\u20134%": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.553,
+            "profitFactor": 0.0,
+            "expectancy": -2.553
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 88,
+            "wins": 24,
+            "losses": 64,
+            "winRate": 27.3,
+            "avgWin": 12.754,
+            "avgLoss": 3.56,
+            "profitFactor": 1.343,
+            "expectancy": 0.8937
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
       "ticker": "ZENSARTECH.NS",
       "name": "ZENSARTECH",
       "sector": "NSE",
@@ -54145,200 +54339,6 @@
             "avgLoss": 4.088,
             "profitFactor": 0.743,
             "expectancy": -0.8182
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
-      "ticker": "BHARATFORG.NS",
-      "name": "BHARATFORG",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "No signal. EMA spread 2.32% | RSI 57.6",
-      "alertLevel": "normal",
-      "currentPrice": 1830.0,
-      "ema20": 1773.08,
-      "ema50": 1815.27,
-      "emaSpread": 2.324,
-      "rsi": 57.6,
-      "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.937,
-      "momBucket": "Move <3%",
-      "atr": 48.86,
-      "atrStopFloor": 1756.7,
-      "ema20StopFloor": 1773.08,
-      "swingLowFloor": 1680.1,
-      "isCompressed": false,
-      "isVolumeDryUp": true,
-      "stratA_active": false,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 1884.7,
-        "boxLow": 1680.1,
-        "boxDepth": 12.18,
-        "boxDuration": 0,
-        "ceilTouches": 0,
-        "floorTouches": 0,
-        "closeViolations": 0,
-        "boxNote": "Range too narrow: 12.2% < 20.0% required"
-      },
-      "cohort": "NONE",
-      "cohortLabel": "No convergence signal",
-      "framework": "A",
-      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
-      "backtest": {
-        "btEvents": 88,
-        "btWinRate": 27.3,
-        "btProfitFactor": 1.343,
-        "btExpectancy": 0.8937,
-        "btMaxDrawdown": 20.28,
-        "btAvgMAE": 5.807,
-        "btAvgMFE": 7.513,
-        "btAvgWin": 12.754,
-        "btAvgLoss": 3.56,
-        "btMedT5": -0.392,
-        "btMedT20": -1.573,
-        "btMeetsRR": false,
-        "btNote": "88 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 88,
-            "wins": 19,
-            "losses": 69,
-            "winRate": 21.6,
-            "avgWin": 13.106,
-            "avgLoss": 2.0,
-            "profitFactor": 1.804,
-            "expectancy": 1.2629
-          },
-          "atr1_5x": {
-            "events": 88,
-            "wins": 24,
-            "losses": 64,
-            "winRate": 27.3,
-            "avgWin": 12.754,
-            "avgLoss": 3.56,
-            "profitFactor": 1.343,
-            "expectancy": 0.8937
-          },
-          "ema20": {
-            "events": 88,
-            "wins": 14,
-            "losses": 74,
-            "winRate": 15.9,
-            "avgWin": 13.435,
-            "avgLoss": 1.836,
-            "profitFactor": 1.384,
-            "expectancy": 0.5921
-          },
-          "swingLow": {
-            "events": 88,
-            "wins": 24,
-            "losses": 64,
-            "winRate": 27.3,
-            "avgWin": 12.754,
-            "avgLoss": 2.595,
-            "profitFactor": 1.843,
-            "expectancy": 1.5953
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 8,
-            "wins": 0,
-            "losses": 8,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.84,
-            "profitFactor": 0.0,
-            "expectancy": -3.84
-          },
-          "RSI 40\u201350": {
-            "events": 40,
-            "wins": 5,
-            "losses": 35,
-            "winRate": 12.5,
-            "avgWin": 10.882,
-            "avgLoss": 3.42,
-            "profitFactor": 0.455,
-            "expectancy": -1.6322
-          },
-          "RSI 50\u201355": {
-            "events": 24,
-            "wins": 10,
-            "losses": 14,
-            "winRate": 41.7,
-            "avgWin": 12.697,
-            "avgLoss": 3.98,
-            "profitFactor": 2.278,
-            "expectancy": 2.9743
-          },
-          "RSI 55\u201360": {
-            "events": 8,
-            "wins": 6,
-            "losses": 2,
-            "winRate": 75.0,
-            "avgWin": 12.305,
-            "avgLoss": 2.615,
-            "profitFactor": 14.119,
-            "expectancy": 8.575
-          },
-          "RSI 60\u201365": {
-            "events": 6,
-            "wins": 3,
-            "losses": 3,
-            "winRate": 50.0,
-            "avgWin": 16.964,
-            "avgLoss": 3.145,
-            "profitFactor": 5.394,
-            "expectancy": 6.9095
-          },
-          "RSI >65": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.528,
-            "profitFactor": 0.0,
-            "expectancy": -3.528
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 86,
-            "wins": 24,
-            "losses": 62,
-            "winRate": 27.9,
-            "avgWin": 12.754,
-            "avgLoss": 3.593,
-            "profitFactor": 1.374,
-            "expectancy": 0.9678
-          },
-          "Move 3\u20134%": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.553,
-            "profitFactor": 0.0,
-            "expectancy": -2.553
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 88,
-            "wins": 24,
-            "losses": 64,
-            "winRate": 27.3,
-            "avgWin": 12.754,
-            "avgLoss": 3.56,
-            "profitFactor": 1.343,
-            "expectancy": 0.8937
           }
         }
       },
@@ -54980,7 +54980,7 @@
       "emaSpread": 2.751,
       "rsi": 57.09,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.491,
+      "volumeRatio": 0.492,
       "momBucket": "Move <3%",
       "atr": 92.07,
       "atrStopFloor": 2452.79,
@@ -56010,7 +56010,7 @@
       "emaSpread": 1.829,
       "rsi": 56.75,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.338,
+      "volumeRatio": 0.339,
       "momBucket": "Move <3%",
       "atr": 6.13,
       "atrStopFloor": 129.13,
@@ -56622,7 +56622,7 @@
       "emaSpread": 2.153,
       "rsi": 56.57,
       "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.478,
+      "volumeRatio": 0.479,
       "momBucket": "Move 3\u20134%",
       "atr": 4.32,
       "atrStopFloor": 121.3,
@@ -58455,200 +58455,6 @@
       "marketRegime": "positive"
     },
     {
-      "ticker": "BAJFINANCE.NS",
-      "name": "Bajaj Finance",
-      "sector": "Finance",
-      "isSeed": true,
-      "status": "ok",
-      "alert": "No signal. EMA spread 3.04% | RSI 55.89",
-      "alertLevel": "normal",
-      "currentPrice": 1091.1,
-      "ema20": 1075.76,
-      "ema50": 1044.04,
-      "emaSpread": 3.038,
-      "rsi": 55.89,
-      "rsiBucket": "RSI 55\u201360",
-      "volumeRatio": 0.986,
-      "momBucket": "Move <3%",
-      "atr": 27.67,
-      "atrStopFloor": 1049.59,
-      "ema20StopFloor": 1075.76,
-      "swingLowFloor": 962.1,
-      "isCompressed": false,
-      "isVolumeDryUp": true,
-      "stratA_active": false,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 1148.0,
-        "boxLow": 962.1,
-        "boxDepth": 19.32,
-        "boxDuration": 0,
-        "ceilTouches": 0,
-        "floorTouches": 0,
-        "closeViolations": 0,
-        "boxNote": "Range too narrow: 19.3% < 20.0% required"
-      },
-      "cohort": "NONE",
-      "cohortLabel": "No convergence signal",
-      "framework": "A",
-      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
-      "backtest": {
-        "btEvents": 204,
-        "btWinRate": 13.2,
-        "btProfitFactor": 0.588,
-        "btExpectancy": -1.1091,
-        "btMaxDrawdown": 23.52,
-        "btAvgMAE": 6.075,
-        "btAvgMFE": 5.875,
-        "btAvgWin": 11.93,
-        "btAvgLoss": 3.092,
-        "btMedT5": -0.516,
-        "btMedT20": -2.224,
-        "btMeetsRR": false,
-        "btNote": "204 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 204,
-            "wins": 15,
-            "losses": 189,
-            "winRate": 7.4,
-            "avgWin": 11.071,
-            "avgLoss": 2.0,
-            "profitFactor": 0.439,
-            "expectancy": -1.0327
-          },
-          "atr1_5x": {
-            "events": 204,
-            "wins": 27,
-            "losses": 177,
-            "winRate": 13.2,
-            "avgWin": 11.93,
-            "avgLoss": 3.092,
-            "profitFactor": 0.588,
-            "expectancy": -1.1091
-          },
-          "ema20": {
-            "events": 204,
-            "wins": 8,
-            "losses": 196,
-            "winRate": 3.9,
-            "avgWin": 12.483,
-            "avgLoss": 2.043,
-            "profitFactor": 0.249,
-            "expectancy": -1.4765
-          },
-          "swingLow": {
-            "events": 204,
-            "wins": 24,
-            "losses": 180,
-            "winRate": 11.8,
-            "avgWin": 11.998,
-            "avgLoss": 3.013,
-            "profitFactor": 0.531,
-            "expectancy": -1.2417
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 28,
-            "wins": 7,
-            "losses": 21,
-            "winRate": 25.0,
-            "avgWin": 10.916,
-            "avgLoss": 2.888,
-            "profitFactor": 1.26,
-            "expectancy": 0.563
-          },
-          "RSI 40\u201350": {
-            "events": 82,
-            "wins": 10,
-            "losses": 72,
-            "winRate": 12.2,
-            "avgWin": 11.973,
-            "avgLoss": 3.256,
-            "profitFactor": 0.511,
-            "expectancy": -1.3981
-          },
-          "RSI 50\u201355": {
-            "events": 31,
-            "wins": 3,
-            "losses": 28,
-            "winRate": 9.7,
-            "avgWin": 11.439,
-            "avgLoss": 3.014,
-            "profitFactor": 0.407,
-            "expectancy": -1.6121
-          },
-          "RSI 55\u201360": {
-            "events": 19,
-            "wins": 0,
-            "losses": 19,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.987,
-            "profitFactor": 0.0,
-            "expectancy": -2.987
-          },
-          "RSI 60\u201365": {
-            "events": 23,
-            "wins": 5,
-            "losses": 18,
-            "winRate": 21.7,
-            "avgWin": 12.506,
-            "avgLoss": 3.304,
-            "profitFactor": 1.051,
-            "expectancy": 0.1268
-          },
-          "RSI >65": {
-            "events": 21,
-            "wins": 2,
-            "losses": 19,
-            "winRate": 9.5,
-            "avgWin": 14.564,
-            "avgLoss": 2.719,
-            "profitFactor": 0.564,
-            "expectancy": -1.0771
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 202,
-            "wins": 27,
-            "losses": 175,
-            "winRate": 13.4,
-            "avgWin": 11.93,
-            "avgLoss": 3.087,
-            "profitFactor": 0.596,
-            "expectancy": -1.0747
-          },
-          "Move 3\u20134%": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.612,
-            "profitFactor": 0.0,
-            "expectancy": -3.612
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 204,
-            "wins": 27,
-            "losses": 177,
-            "winRate": 13.2,
-            "avgWin": 11.93,
-            "avgLoss": 3.092,
-            "profitFactor": 0.588,
-            "expectancy": -1.1091
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
       "ticker": "KIRLOSENG.NS",
       "name": "KIRLOSENG",
       "sector": "NSE",
@@ -58837,6 +58643,200 @@
             "avgLoss": 5.578,
             "profitFactor": 1.585,
             "expectancy": 1.9133
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
+      "ticker": "BAJFINANCE.NS",
+      "name": "Bajaj Finance",
+      "sector": "Finance",
+      "isSeed": true,
+      "status": "ok",
+      "alert": "No signal. EMA spread 3.04% | RSI 55.89",
+      "alertLevel": "normal",
+      "currentPrice": 1091.1,
+      "ema20": 1075.76,
+      "ema50": 1044.04,
+      "emaSpread": 3.038,
+      "rsi": 55.89,
+      "rsiBucket": "RSI 55\u201360",
+      "volumeRatio": 0.986,
+      "momBucket": "Move <3%",
+      "atr": 27.67,
+      "atrStopFloor": 1049.59,
+      "ema20StopFloor": 1075.76,
+      "swingLowFloor": 962.1,
+      "isCompressed": false,
+      "isVolumeDryUp": true,
+      "stratA_active": false,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 1148.0,
+        "boxLow": 962.1,
+        "boxDepth": 19.32,
+        "boxDuration": 0,
+        "ceilTouches": 0,
+        "floorTouches": 0,
+        "closeViolations": 0,
+        "boxNote": "Range too narrow: 19.3% < 20.0% required"
+      },
+      "cohort": "NONE",
+      "cohortLabel": "No convergence signal",
+      "framework": "A",
+      "frameworkDesc": "Framework A \u2014 Swing Breakout (5\u201315 sessions). Price above EMA-50.",
+      "backtest": {
+        "btEvents": 204,
+        "btWinRate": 13.2,
+        "btProfitFactor": 0.588,
+        "btExpectancy": -1.1091,
+        "btMaxDrawdown": 23.52,
+        "btAvgMAE": 6.075,
+        "btAvgMFE": 5.875,
+        "btAvgWin": 11.93,
+        "btAvgLoss": 3.092,
+        "btMedT5": -0.516,
+        "btMedT20": -2.224,
+        "btMeetsRR": false,
+        "btNote": "204 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 204,
+            "wins": 15,
+            "losses": 189,
+            "winRate": 7.4,
+            "avgWin": 11.071,
+            "avgLoss": 2.0,
+            "profitFactor": 0.439,
+            "expectancy": -1.0327
+          },
+          "atr1_5x": {
+            "events": 204,
+            "wins": 27,
+            "losses": 177,
+            "winRate": 13.2,
+            "avgWin": 11.93,
+            "avgLoss": 3.092,
+            "profitFactor": 0.588,
+            "expectancy": -1.1091
+          },
+          "ema20": {
+            "events": 204,
+            "wins": 8,
+            "losses": 196,
+            "winRate": 3.9,
+            "avgWin": 12.483,
+            "avgLoss": 2.043,
+            "profitFactor": 0.249,
+            "expectancy": -1.4765
+          },
+          "swingLow": {
+            "events": 204,
+            "wins": 24,
+            "losses": 180,
+            "winRate": 11.8,
+            "avgWin": 11.998,
+            "avgLoss": 3.013,
+            "profitFactor": 0.531,
+            "expectancy": -1.2417
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 28,
+            "wins": 7,
+            "losses": 21,
+            "winRate": 25.0,
+            "avgWin": 10.916,
+            "avgLoss": 2.888,
+            "profitFactor": 1.26,
+            "expectancy": 0.563
+          },
+          "RSI 40\u201350": {
+            "events": 82,
+            "wins": 10,
+            "losses": 72,
+            "winRate": 12.2,
+            "avgWin": 11.973,
+            "avgLoss": 3.256,
+            "profitFactor": 0.511,
+            "expectancy": -1.3981
+          },
+          "RSI 50\u201355": {
+            "events": 31,
+            "wins": 3,
+            "losses": 28,
+            "winRate": 9.7,
+            "avgWin": 11.439,
+            "avgLoss": 3.014,
+            "profitFactor": 0.407,
+            "expectancy": -1.6121
+          },
+          "RSI 55\u201360": {
+            "events": 19,
+            "wins": 0,
+            "losses": 19,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.987,
+            "profitFactor": 0.0,
+            "expectancy": -2.987
+          },
+          "RSI 60\u201365": {
+            "events": 23,
+            "wins": 5,
+            "losses": 18,
+            "winRate": 21.7,
+            "avgWin": 12.506,
+            "avgLoss": 3.304,
+            "profitFactor": 1.051,
+            "expectancy": 0.1268
+          },
+          "RSI >65": {
+            "events": 21,
+            "wins": 2,
+            "losses": 19,
+            "winRate": 9.5,
+            "avgWin": 14.564,
+            "avgLoss": 2.719,
+            "profitFactor": 0.564,
+            "expectancy": -1.0771
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 202,
+            "wins": 27,
+            "losses": 175,
+            "winRate": 13.4,
+            "avgWin": 11.93,
+            "avgLoss": 3.087,
+            "profitFactor": 0.596,
+            "expectancy": -1.0747
+          },
+          "Move 3\u20134%": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.612,
+            "profitFactor": 0.0,
+            "expectancy": -3.612
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 204,
+            "wins": 27,
+            "losses": 177,
+            "winRate": 13.2,
+            "avgWin": 11.93,
+            "avgLoss": 3.092,
+            "profitFactor": 0.588,
+            "expectancy": -1.1091
           }
         }
       },
@@ -64892,7 +64892,7 @@
       "emaSpread": 1.571,
       "rsi": 52.78,
       "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.317,
+      "volumeRatio": 0.318,
       "momBucket": "Move <3%",
       "atr": 49.45,
       "atrStopFloor": 1681.03,
@@ -65494,7 +65494,7 @@
       "emaSpread": 1.618,
       "rsi": 52.67,
       "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.688,
+      "volumeRatio": 0.689,
       "momBucket": "Move <3%",
       "atr": 32.62,
       "atrStopFloor": 1102.87,
@@ -66514,7 +66514,7 @@
       "emaSpread": 2.716,
       "rsi": 52.2,
       "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.879,
+      "volumeRatio": 0.88,
       "momBucket": "Move 3\u20134%",
       "atr": 1.02,
       "atrStopFloor": 30.93,
@@ -66708,7 +66708,7 @@
       "emaSpread": 2.46,
       "rsi": 52.19,
       "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.537,
+      "volumeRatio": 0.538,
       "momBucket": "Move <3%",
       "atr": 6.96,
       "atrStopFloor": 135.2,
@@ -67922,7 +67922,7 @@
       "emaSpread": 2.363,
       "rsi": 51.37,
       "rsiBucket": "RSI 50\u201355",
-      "volumeRatio": 0.262,
+      "volumeRatio": 0.263,
       "momBucket": "Move <3%",
       "atr": 14.38,
       "atrStopFloor": 639.19,
@@ -71758,7 +71758,7 @@
       "emaSpread": 3.568,
       "rsi": 49.57,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 1.094,
+      "volumeRatio": 1.096,
       "momBucket": "Move <3%",
       "atr": 46.97,
       "atrStopFloor": 1983.44,
@@ -72952,7 +72952,7 @@
       "emaSpread": 2.293,
       "rsi": 48.71,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.456,
+      "volumeRatio": 0.457,
       "momBucket": "Move <3%",
       "atr": 8.86,
       "atrStopFloor": 360.65,
@@ -75203,200 +75203,6 @@
       "marketRegime": "positive"
     },
     {
-      "ticker": "KAYNES.NS",
-      "name": "KAYNES",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "No signal. EMA spread 6.63% | RSI 46.87",
-      "alertLevel": "normal",
-      "currentPrice": 2940.0,
-      "ema20": 2938.57,
-      "ema50": 3147.09,
-      "emaSpread": 6.626,
-      "rsi": 46.87,
-      "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 2.736,
-      "momBucket": "Move >8%",
-      "atr": 144.39,
-      "atrStopFloor": 2723.41,
-      "ema20StopFloor": 2938.57,
-      "swingLowFloor": 2672.4,
-      "isCompressed": false,
-      "isVolumeDryUp": false,
-      "stratA_active": false,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 3499.0,
-        "boxLow": 2672.4,
-        "boxDepth": 30.93,
-        "boxDuration": 21,
-        "ceilTouches": 2,
-        "floorTouches": 4,
-        "closeViolations": 0,
-        "boxNote": "Box 30.9% deep | 21d | Ceil touches: 2 | Floor touches: 4 | Close violations: 0 \u2190 need 3 ceiling touches"
-      },
-      "cohort": "NONE",
-      "cohortLabel": "No convergence signal",
-      "framework": "B",
-      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
-      "backtest": {
-        "btEvents": 51,
-        "btWinRate": 15.7,
-        "btProfitFactor": 0.444,
-        "btExpectancy": -2.3707,
-        "btMaxDrawdown": 42.49,
-        "btAvgMAE": 12.332,
-        "btAvgMFE": 7.732,
-        "btAvgWin": 12.08,
-        "btAvgLoss": 5.062,
-        "btMedT5": -1.905,
-        "btMedT20": -4.589,
-        "btMeetsRR": false,
-        "btNote": "51 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 51,
-            "wins": 6,
-            "losses": 45,
-            "winRate": 11.8,
-            "avgWin": 12.184,
-            "avgLoss": 2.0,
-            "profitFactor": 0.812,
-            "expectancy": -0.3263
-          },
-          "atr1_5x": {
-            "events": 51,
-            "wins": 8,
-            "losses": 43,
-            "winRate": 15.7,
-            "avgWin": 12.08,
-            "avgLoss": 5.062,
-            "profitFactor": 0.444,
-            "expectancy": -2.3707
-          },
-          "ema20": {
-            "events": 51,
-            "wins": 3,
-            "losses": 48,
-            "winRate": 5.9,
-            "avgWin": 11.263,
-            "avgLoss": 3.799,
-            "profitFactor": 0.185,
-            "expectancy": -2.9103
-          },
-          "swingLow": {
-            "events": 51,
-            "wins": 8,
-            "losses": 43,
-            "winRate": 15.7,
-            "avgWin": 12.08,
-            "avgLoss": 4.766,
-            "profitFactor": 0.472,
-            "expectancy": -2.1212
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 14,
-            "wins": 1,
-            "losses": 13,
-            "winRate": 7.1,
-            "avgWin": 10.91,
-            "avgLoss": 3.756,
-            "profitFactor": 0.223,
-            "expectancy": -2.7147
-          },
-          "RSI 40\u201350": {
-            "events": 22,
-            "wins": 4,
-            "losses": 18,
-            "winRate": 18.2,
-            "avgWin": 12.984,
-            "avgLoss": 6.163,
-            "profitFactor": 0.468,
-            "expectancy": -2.6782
-          },
-          "RSI 50\u201355": {
-            "events": 5,
-            "wins": 0,
-            "losses": 5,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 5.052,
-            "profitFactor": 0.0,
-            "expectancy": -5.052
-          },
-          "RSI 55\u201360": {
-            "events": 4,
-            "wins": 2,
-            "losses": 2,
-            "winRate": 50.0,
-            "avgWin": 11.201,
-            "avgLoss": 2.0,
-            "profitFactor": 5.601,
-            "expectancy": 4.6005
-          },
-          "RSI >65": {
-            "events": 6,
-            "wins": 1,
-            "losses": 5,
-            "winRate": 16.7,
-            "avgWin": 11.386,
-            "avgLoss": 5.732,
-            "profitFactor": 0.397,
-            "expectancy": -2.8733
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 45,
-            "wins": 7,
-            "losses": 38,
-            "winRate": 15.6,
-            "avgWin": 11.878,
-            "avgLoss": 5.037,
-            "profitFactor": 0.434,
-            "expectancy": -2.3983
-          },
-          "Move 3\u20134%": {
-            "events": 4,
-            "wins": 0,
-            "losses": 4,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 6.064,
-            "profitFactor": 0.0,
-            "expectancy": -6.064
-          },
-          "Move 4\u20135%": {
-            "events": 2,
-            "wins": 1,
-            "losses": 1,
-            "winRate": 50.0,
-            "avgWin": 13.49,
-            "avgLoss": 2.0,
-            "profitFactor": 6.745,
-            "expectancy": 5.745
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 51,
-            "wins": 8,
-            "losses": 43,
-            "winRate": 15.7,
-            "avgWin": 12.08,
-            "avgLoss": 5.062,
-            "profitFactor": 0.444,
-            "expectancy": -2.3707
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
       "ticker": "HEROMOTOCO.NS",
       "name": "HEROMOTOCO",
       "sector": "NSE",
@@ -75585,6 +75391,200 @@
             "avgLoss": 3.477,
             "profitFactor": 1.976,
             "expectancy": 2.1149
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
+      "ticker": "KAYNES.NS",
+      "name": "KAYNES",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "No signal. EMA spread 6.63% | RSI 46.87",
+      "alertLevel": "normal",
+      "currentPrice": 2940.0,
+      "ema20": 2938.57,
+      "ema50": 3147.09,
+      "emaSpread": 6.626,
+      "rsi": 46.87,
+      "rsiBucket": "RSI 40\u201350",
+      "volumeRatio": 2.736,
+      "momBucket": "Move >8%",
+      "atr": 144.39,
+      "atrStopFloor": 2723.41,
+      "ema20StopFloor": 2938.57,
+      "swingLowFloor": 2672.4,
+      "isCompressed": false,
+      "isVolumeDryUp": false,
+      "stratA_active": false,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 3499.0,
+        "boxLow": 2672.4,
+        "boxDepth": 30.93,
+        "boxDuration": 21,
+        "ceilTouches": 2,
+        "floorTouches": 4,
+        "closeViolations": 0,
+        "boxNote": "Box 30.9% deep | 21d | Ceil touches: 2 | Floor touches: 4 | Close violations: 0 \u2190 need 3 ceiling touches"
+      },
+      "cohort": "NONE",
+      "cohortLabel": "No convergence signal",
+      "framework": "B",
+      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
+      "backtest": {
+        "btEvents": 51,
+        "btWinRate": 15.7,
+        "btProfitFactor": 0.444,
+        "btExpectancy": -2.3707,
+        "btMaxDrawdown": 42.49,
+        "btAvgMAE": 12.332,
+        "btAvgMFE": 7.732,
+        "btAvgWin": 12.08,
+        "btAvgLoss": 5.062,
+        "btMedT5": -1.905,
+        "btMedT20": -4.589,
+        "btMeetsRR": false,
+        "btNote": "51 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 51,
+            "wins": 6,
+            "losses": 45,
+            "winRate": 11.8,
+            "avgWin": 12.184,
+            "avgLoss": 2.0,
+            "profitFactor": 0.812,
+            "expectancy": -0.3263
+          },
+          "atr1_5x": {
+            "events": 51,
+            "wins": 8,
+            "losses": 43,
+            "winRate": 15.7,
+            "avgWin": 12.08,
+            "avgLoss": 5.062,
+            "profitFactor": 0.444,
+            "expectancy": -2.3707
+          },
+          "ema20": {
+            "events": 51,
+            "wins": 3,
+            "losses": 48,
+            "winRate": 5.9,
+            "avgWin": 11.263,
+            "avgLoss": 3.799,
+            "profitFactor": 0.185,
+            "expectancy": -2.9103
+          },
+          "swingLow": {
+            "events": 51,
+            "wins": 8,
+            "losses": 43,
+            "winRate": 15.7,
+            "avgWin": 12.08,
+            "avgLoss": 4.766,
+            "profitFactor": 0.472,
+            "expectancy": -2.1212
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 14,
+            "wins": 1,
+            "losses": 13,
+            "winRate": 7.1,
+            "avgWin": 10.91,
+            "avgLoss": 3.756,
+            "profitFactor": 0.223,
+            "expectancy": -2.7147
+          },
+          "RSI 40\u201350": {
+            "events": 22,
+            "wins": 4,
+            "losses": 18,
+            "winRate": 18.2,
+            "avgWin": 12.984,
+            "avgLoss": 6.163,
+            "profitFactor": 0.468,
+            "expectancy": -2.6782
+          },
+          "RSI 50\u201355": {
+            "events": 5,
+            "wins": 0,
+            "losses": 5,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 5.052,
+            "profitFactor": 0.0,
+            "expectancy": -5.052
+          },
+          "RSI 55\u201360": {
+            "events": 4,
+            "wins": 2,
+            "losses": 2,
+            "winRate": 50.0,
+            "avgWin": 11.201,
+            "avgLoss": 2.0,
+            "profitFactor": 5.601,
+            "expectancy": 4.6005
+          },
+          "RSI >65": {
+            "events": 6,
+            "wins": 1,
+            "losses": 5,
+            "winRate": 16.7,
+            "avgWin": 11.386,
+            "avgLoss": 5.732,
+            "profitFactor": 0.397,
+            "expectancy": -2.8733
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 45,
+            "wins": 7,
+            "losses": 38,
+            "winRate": 15.6,
+            "avgWin": 11.878,
+            "avgLoss": 5.037,
+            "profitFactor": 0.434,
+            "expectancy": -2.3983
+          },
+          "Move 3\u20134%": {
+            "events": 4,
+            "wins": 0,
+            "losses": 4,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 6.064,
+            "profitFactor": 0.0,
+            "expectancy": -6.064
+          },
+          "Move 4\u20135%": {
+            "events": 2,
+            "wins": 1,
+            "losses": 1,
+            "winRate": 50.0,
+            "avgWin": 13.49,
+            "avgLoss": 2.0,
+            "profitFactor": 6.745,
+            "expectancy": 5.745
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 51,
+            "wins": 8,
+            "losses": 43,
+            "winRate": 15.7,
+            "avgWin": 12.08,
+            "avgLoss": 5.062,
+            "profitFactor": 0.444,
+            "expectancy": -2.3707
           }
         }
       },
@@ -75992,7 +75992,7 @@
       "emaSpread": 2.171,
       "rsi": 46.51,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.499,
+      "volumeRatio": 0.5,
       "momBucket": "Move <3%",
       "atr": 77.76,
       "atrStopFloor": 3111.26,
@@ -76410,7 +76410,7 @@
       "emaSpread": 8.758,
       "rsi": 46.01,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 7.661,
+      "volumeRatio": 7.662,
       "momBucket": "Move 5\u20136%",
       "atr": 75.81,
       "atrStopFloor": 2702.19,
@@ -76614,7 +76614,7 @@
       "emaSpread": 1.702,
       "rsi": 45.88,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 2.006,
+      "volumeRatio": 2.007,
       "momBucket": "Move 4\u20135%",
       "atr": 10.01,
       "atrStopFloor": 210.38,
@@ -78226,7 +78226,7 @@
       "emaSpread": 1.777,
       "rsi": 45.38,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.973,
+      "volumeRatio": 0.976,
       "momBucket": "Move <3%",
       "atr": 0.7,
       "atrStopFloor": 29.52,
@@ -78808,7 +78808,7 @@
       "emaSpread": 2.45,
       "rsi": 45.19,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.36,
+      "volumeRatio": 0.361,
       "momBucket": "Move <3%",
       "atr": 14.54,
       "atrStopFloor": 703.74,
@@ -79193,210 +79193,6 @@
       "marketRegime": "positive"
     },
     {
-      "ticker": "ABSLAMC.NS",
-      "name": "ABSLAMC",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "No signal. EMA spread 1.77% | RSI 45.15",
-      "alertLevel": "normal",
-      "currentPrice": 907.0,
-      "ema20": 927.93,
-      "ema50": 944.64,
-      "emaSpread": 1.769,
-      "rsi": 45.15,
-      "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.548,
-      "momBucket": "Move <3%",
-      "atr": 30.34,
-      "atrStopFloor": 861.49,
-      "ema20StopFloor": 927.93,
-      "swingLowFloor": 807.95,
-      "isCompressed": false,
-      "isVolumeDryUp": true,
-      "stratA_active": false,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 998.3,
-        "boxLow": 807.95,
-        "boxDepth": 23.56,
-        "boxDuration": 21,
-        "ceilTouches": 3,
-        "floorTouches": 2,
-        "closeViolations": 0,
-        "boxNote": "Box 23.6% deep | 21d | Ceil touches: 3 | Floor touches: 2 | Close violations: 0 \u2190 need 3 floor touches"
-      },
-      "cohort": "NONE",
-      "cohortLabel": "No convergence signal",
-      "framework": "B",
-      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
-      "backtest": {
-        "btEvents": 89,
-        "btWinRate": 36.0,
-        "btProfitFactor": 1.406,
-        "btExpectancy": 1.1786,
-        "btMaxDrawdown": 28.46,
-        "btAvgMAE": 8.517,
-        "btAvgMFE": 9.42,
-        "btAvgWin": 11.29,
-        "btAvgLoss": 4.509,
-        "btMedT5": 2.516,
-        "btMedT20": -3.524,
-        "btMeetsRR": false,
-        "btNote": "89 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 89,
-            "wins": 24,
-            "losses": 65,
-            "winRate": 27.0,
-            "avgWin": 11.376,
-            "avgLoss": 2.0,
-            "profitFactor": 2.1,
-            "expectancy": 1.6115
-          },
-          "atr1_5x": {
-            "events": 89,
-            "wins": 32,
-            "losses": 57,
-            "winRate": 36.0,
-            "avgWin": 11.29,
-            "avgLoss": 4.509,
-            "profitFactor": 1.406,
-            "expectancy": 1.1786
-          },
-          "ema20": {
-            "events": 89,
-            "wins": 14,
-            "losses": 75,
-            "winRate": 15.7,
-            "avgWin": 11.056,
-            "avgLoss": 2.972,
-            "profitFactor": 0.694,
-            "expectancy": -0.7696
-          },
-          "swingLow": {
-            "events": 89,
-            "wins": 28,
-            "losses": 61,
-            "winRate": 31.5,
-            "avgWin": 11.255,
-            "avgLoss": 4.328,
-            "profitFactor": 1.194,
-            "expectancy": 0.5806
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 16,
-            "wins": 2,
-            "losses": 14,
-            "winRate": 12.5,
-            "avgWin": 12.659,
-            "avgLoss": 4.455,
-            "profitFactor": 0.406,
-            "expectancy": -2.3158
-          },
-          "RSI 40\u201350": {
-            "events": 38,
-            "wins": 12,
-            "losses": 26,
-            "winRate": 31.6,
-            "avgWin": 11.554,
-            "avgLoss": 4.85,
-            "profitFactor": 1.099,
-            "expectancy": 0.3337
-          },
-          "RSI 50\u201355": {
-            "events": 11,
-            "wins": 8,
-            "losses": 3,
-            "winRate": 72.7,
-            "avgWin": 11.276,
-            "avgLoss": 4.322,
-            "profitFactor": 6.957,
-            "expectancy": 7.0177
-          },
-          "RSI 55\u201360": {
-            "events": 13,
-            "wins": 8,
-            "losses": 5,
-            "winRate": 61.5,
-            "avgWin": 10.619,
-            "avgLoss": 4.685,
-            "profitFactor": 3.626,
-            "expectancy": 4.727
-          },
-          "RSI 60\u201365": {
-            "events": 11,
-            "wins": 2,
-            "losses": 9,
-            "winRate": 18.2,
-            "avgWin": 11.081,
-            "avgLoss": 3.571,
-            "profitFactor": 0.69,
-            "expectancy": -0.9043
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 80,
-            "wins": 28,
-            "losses": 52,
-            "winRate": 35.0,
-            "avgWin": 11.35,
-            "avgLoss": 4.387,
-            "profitFactor": 1.393,
-            "expectancy": 1.1209
-          },
-          "Move 3\u20134%": {
-            "events": 5,
-            "wins": 2,
-            "losses": 3,
-            "winRate": 40.0,
-            "avgWin": 10.778,
-            "avgLoss": 5.643,
-            "profitFactor": 1.273,
-            "expectancy": 0.9254
-          },
-          "Move 4\u20135%": {
-            "events": 2,
-            "wins": 2,
-            "losses": 0,
-            "winRate": 100.0,
-            "avgWin": 10.967,
-            "avgLoss": 0,
-            "profitFactor": null,
-            "expectancy": 10.967
-          },
-          "Move 6\u20138%": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 5.966,
-            "profitFactor": 0.0,
-            "expectancy": -5.966
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 89,
-            "wins": 32,
-            "losses": 57,
-            "winRate": 36.0,
-            "avgWin": 11.29,
-            "avgLoss": 4.509,
-            "profitFactor": 1.406,
-            "expectancy": 1.1786
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
       "ticker": "CEMPRO.NS",
       "name": "CEMPRO",
       "sector": "NSE",
@@ -79605,6 +79401,210 @@
             "avgLoss": 4.094,
             "profitFactor": 1.205,
             "expectancy": 0.6296
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
+      "ticker": "ABSLAMC.NS",
+      "name": "ABSLAMC",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "No signal. EMA spread 1.77% | RSI 45.15",
+      "alertLevel": "normal",
+      "currentPrice": 907.0,
+      "ema20": 927.93,
+      "ema50": 944.64,
+      "emaSpread": 1.769,
+      "rsi": 45.15,
+      "rsiBucket": "RSI 40\u201350",
+      "volumeRatio": 0.548,
+      "momBucket": "Move <3%",
+      "atr": 30.34,
+      "atrStopFloor": 861.49,
+      "ema20StopFloor": 927.93,
+      "swingLowFloor": 807.95,
+      "isCompressed": false,
+      "isVolumeDryUp": true,
+      "stratA_active": false,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 998.3,
+        "boxLow": 807.95,
+        "boxDepth": 23.56,
+        "boxDuration": 21,
+        "ceilTouches": 3,
+        "floorTouches": 2,
+        "closeViolations": 0,
+        "boxNote": "Box 23.6% deep | 21d | Ceil touches: 3 | Floor touches: 2 | Close violations: 0 \u2190 need 3 floor touches"
+      },
+      "cohort": "NONE",
+      "cohortLabel": "No convergence signal",
+      "framework": "B",
+      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
+      "backtest": {
+        "btEvents": 89,
+        "btWinRate": 36.0,
+        "btProfitFactor": 1.406,
+        "btExpectancy": 1.1786,
+        "btMaxDrawdown": 28.46,
+        "btAvgMAE": 8.517,
+        "btAvgMFE": 9.42,
+        "btAvgWin": 11.29,
+        "btAvgLoss": 4.509,
+        "btMedT5": 2.516,
+        "btMedT20": -3.524,
+        "btMeetsRR": false,
+        "btNote": "89 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 89,
+            "wins": 24,
+            "losses": 65,
+            "winRate": 27.0,
+            "avgWin": 11.376,
+            "avgLoss": 2.0,
+            "profitFactor": 2.1,
+            "expectancy": 1.6115
+          },
+          "atr1_5x": {
+            "events": 89,
+            "wins": 32,
+            "losses": 57,
+            "winRate": 36.0,
+            "avgWin": 11.29,
+            "avgLoss": 4.509,
+            "profitFactor": 1.406,
+            "expectancy": 1.1786
+          },
+          "ema20": {
+            "events": 89,
+            "wins": 14,
+            "losses": 75,
+            "winRate": 15.7,
+            "avgWin": 11.056,
+            "avgLoss": 2.972,
+            "profitFactor": 0.694,
+            "expectancy": -0.7696
+          },
+          "swingLow": {
+            "events": 89,
+            "wins": 28,
+            "losses": 61,
+            "winRate": 31.5,
+            "avgWin": 11.255,
+            "avgLoss": 4.328,
+            "profitFactor": 1.194,
+            "expectancy": 0.5806
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 16,
+            "wins": 2,
+            "losses": 14,
+            "winRate": 12.5,
+            "avgWin": 12.659,
+            "avgLoss": 4.455,
+            "profitFactor": 0.406,
+            "expectancy": -2.3158
+          },
+          "RSI 40\u201350": {
+            "events": 38,
+            "wins": 12,
+            "losses": 26,
+            "winRate": 31.6,
+            "avgWin": 11.554,
+            "avgLoss": 4.85,
+            "profitFactor": 1.099,
+            "expectancy": 0.3337
+          },
+          "RSI 50\u201355": {
+            "events": 11,
+            "wins": 8,
+            "losses": 3,
+            "winRate": 72.7,
+            "avgWin": 11.276,
+            "avgLoss": 4.322,
+            "profitFactor": 6.957,
+            "expectancy": 7.0177
+          },
+          "RSI 55\u201360": {
+            "events": 13,
+            "wins": 8,
+            "losses": 5,
+            "winRate": 61.5,
+            "avgWin": 10.619,
+            "avgLoss": 4.685,
+            "profitFactor": 3.626,
+            "expectancy": 4.727
+          },
+          "RSI 60\u201365": {
+            "events": 11,
+            "wins": 2,
+            "losses": 9,
+            "winRate": 18.2,
+            "avgWin": 11.081,
+            "avgLoss": 3.571,
+            "profitFactor": 0.69,
+            "expectancy": -0.9043
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 80,
+            "wins": 28,
+            "losses": 52,
+            "winRate": 35.0,
+            "avgWin": 11.35,
+            "avgLoss": 4.387,
+            "profitFactor": 1.393,
+            "expectancy": 1.1209
+          },
+          "Move 3\u20134%": {
+            "events": 5,
+            "wins": 2,
+            "losses": 3,
+            "winRate": 40.0,
+            "avgWin": 10.778,
+            "avgLoss": 5.643,
+            "profitFactor": 1.273,
+            "expectancy": 0.9254
+          },
+          "Move 4\u20135%": {
+            "events": 2,
+            "wins": 2,
+            "losses": 0,
+            "winRate": 100.0,
+            "avgWin": 10.967,
+            "avgLoss": 0,
+            "profitFactor": null,
+            "expectancy": 10.967
+          },
+          "Move 6\u20138%": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 5.966,
+            "profitFactor": 0.0,
+            "expectancy": -5.966
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 89,
+            "wins": 32,
+            "losses": 57,
+            "winRate": 36.0,
+            "avgWin": 11.29,
+            "avgLoss": 4.509,
+            "profitFactor": 1.406,
+            "expectancy": 1.1786
           }
         }
       },
@@ -80634,7 +80634,7 @@
       "emaSpread": 1.87,
       "rsi": 44.79,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.519,
+      "volumeRatio": 0.52,
       "momBucket": "Move <3%",
       "atr": 8.36,
       "atrStopFloor": 309.96,
@@ -81450,7 +81450,7 @@
       "emaSpread": 3.834,
       "rsi": 44.54,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 1.721,
+      "volumeRatio": 1.722,
       "momBucket": "Move <3%",
       "atr": 0.38,
       "atrStopFloor": 11.33,
@@ -82691,200 +82691,6 @@
       "marketRegime": "positive"
     },
     {
-      "ticker": "SJVN.NS",
-      "name": "SJVN",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "No signal. EMA spread 3.00% | RSI 44.0",
-      "alertLevel": "normal",
-      "currentPrice": 54.2,
-      "ema20": 55.27,
-      "ema50": 56.98,
-      "emaSpread": 3.001,
-      "rsi": 44.0,
-      "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.529,
-      "momBucket": "Move <3%",
-      "atr": 1.45,
-      "atrStopFloor": 52.02,
-      "ema20StopFloor": 55.27,
-      "swingLowFloor": 53.97,
-      "isCompressed": false,
-      "isVolumeDryUp": true,
-      "stratA_active": false,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 61.1,
-        "boxLow": 53.97,
-        "boxDepth": 13.21,
-        "boxDuration": 0,
-        "ceilTouches": 0,
-        "floorTouches": 0,
-        "closeViolations": 0,
-        "boxNote": "Range too narrow: 13.2% < 20.0% required"
-      },
-      "cohort": "NONE",
-      "cohortLabel": "No convergence signal",
-      "framework": "B",
-      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
-      "backtest": {
-        "btEvents": 143,
-        "btWinRate": 7.7,
-        "btProfitFactor": 0.249,
-        "btExpectancy": -2.6096,
-        "btMaxDrawdown": 23.63,
-        "btAvgMAE": 7.077,
-        "btAvgMFE": 4.995,
-        "btAvgWin": 11.252,
-        "btAvgLoss": 3.766,
-        "btMedT5": -0.759,
-        "btMedT20": -3.641,
-        "btMeetsRR": false,
-        "btNote": "143 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 143,
-            "wins": 7,
-            "losses": 136,
-            "winRate": 4.9,
-            "avgWin": 10.979,
-            "avgLoss": 2.0,
-            "profitFactor": 0.283,
-            "expectancy": -1.364
-          },
-          "atr1_5x": {
-            "events": 143,
-            "wins": 11,
-            "losses": 132,
-            "winRate": 7.7,
-            "avgWin": 11.252,
-            "avgLoss": 3.766,
-            "profitFactor": 0.249,
-            "expectancy": -2.6096
-          },
-          "ema20": {
-            "events": 143,
-            "wins": 0,
-            "losses": 143,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 1.922,
-            "profitFactor": 0.0,
-            "expectancy": -1.922
-          },
-          "swingLow": {
-            "events": 143,
-            "wins": 16,
-            "losses": 127,
-            "winRate": 11.2,
-            "avgWin": 11.316,
-            "avgLoss": 4.119,
-            "profitFactor": 0.346,
-            "expectancy": -2.3903
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 17,
-            "wins": 0,
-            "losses": 17,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 3.298,
-            "profitFactor": 0.0,
-            "expectancy": -3.298
-          },
-          "RSI 40\u201350": {
-            "events": 94,
-            "wins": 11,
-            "losses": 83,
-            "winRate": 11.7,
-            "avgWin": 11.252,
-            "avgLoss": 3.593,
-            "profitFactor": 0.415,
-            "expectancy": -1.8561
-          },
-          "RSI 50\u201355": {
-            "events": 20,
-            "wins": 0,
-            "losses": 20,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 4.141,
-            "profitFactor": 0.0,
-            "expectancy": -4.141
-          },
-          "RSI 55\u201360": {
-            "events": 10,
-            "wins": 0,
-            "losses": 10,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 4.939,
-            "profitFactor": 0.0,
-            "expectancy": -4.939
-          },
-          "RSI 60\u201365": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 5.314,
-            "profitFactor": 0.0,
-            "expectancy": -5.314
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 140,
-            "wins": 10,
-            "losses": 130,
-            "winRate": 7.1,
-            "avgWin": 10.828,
-            "avgLoss": 3.794,
-            "profitFactor": 0.22,
-            "expectancy": -2.7558
-          },
-          "Move 3\u20134%": {
-            "events": 2,
-            "wins": 0,
-            "losses": 2,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.0,
-            "profitFactor": 0.0,
-            "expectancy": -2.0
-          },
-          "Move 4\u20135%": {
-            "events": 1,
-            "wins": 1,
-            "losses": 0,
-            "winRate": 100.0,
-            "avgWin": 15.495,
-            "avgLoss": 0,
-            "profitFactor": null,
-            "expectancy": 15.495
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 143,
-            "wins": 11,
-            "losses": 132,
-            "winRate": 7.7,
-            "avgWin": 11.252,
-            "avgLoss": 3.766,
-            "profitFactor": 0.249,
-            "expectancy": -2.6096
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
       "ticker": "JAINREC.NS",
       "name": "JAINREC",
       "sector": "NSE",
@@ -83083,6 +82889,200 @@
             "avgLoss": 6.604,
             "profitFactor": 1.617,
             "expectancy": 2.1046
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
+      "ticker": "SJVN.NS",
+      "name": "SJVN",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "No signal. EMA spread 3.00% | RSI 44.0",
+      "alertLevel": "normal",
+      "currentPrice": 54.2,
+      "ema20": 55.27,
+      "ema50": 56.98,
+      "emaSpread": 3.001,
+      "rsi": 44.0,
+      "rsiBucket": "RSI 40\u201350",
+      "volumeRatio": 0.53,
+      "momBucket": "Move <3%",
+      "atr": 1.45,
+      "atrStopFloor": 52.02,
+      "ema20StopFloor": 55.27,
+      "swingLowFloor": 53.97,
+      "isCompressed": false,
+      "isVolumeDryUp": true,
+      "stratA_active": false,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 61.1,
+        "boxLow": 53.97,
+        "boxDepth": 13.21,
+        "boxDuration": 0,
+        "ceilTouches": 0,
+        "floorTouches": 0,
+        "closeViolations": 0,
+        "boxNote": "Range too narrow: 13.2% < 20.0% required"
+      },
+      "cohort": "NONE",
+      "cohortLabel": "No convergence signal",
+      "framework": "B",
+      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
+      "backtest": {
+        "btEvents": 143,
+        "btWinRate": 7.7,
+        "btProfitFactor": 0.249,
+        "btExpectancy": -2.6096,
+        "btMaxDrawdown": 23.63,
+        "btAvgMAE": 7.077,
+        "btAvgMFE": 4.995,
+        "btAvgWin": 11.252,
+        "btAvgLoss": 3.766,
+        "btMedT5": -0.759,
+        "btMedT20": -3.641,
+        "btMeetsRR": false,
+        "btNote": "143 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 143,
+            "wins": 7,
+            "losses": 136,
+            "winRate": 4.9,
+            "avgWin": 10.979,
+            "avgLoss": 2.0,
+            "profitFactor": 0.283,
+            "expectancy": -1.364
+          },
+          "atr1_5x": {
+            "events": 143,
+            "wins": 11,
+            "losses": 132,
+            "winRate": 7.7,
+            "avgWin": 11.252,
+            "avgLoss": 3.766,
+            "profitFactor": 0.249,
+            "expectancy": -2.6096
+          },
+          "ema20": {
+            "events": 143,
+            "wins": 0,
+            "losses": 143,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 1.922,
+            "profitFactor": 0.0,
+            "expectancy": -1.922
+          },
+          "swingLow": {
+            "events": 143,
+            "wins": 16,
+            "losses": 127,
+            "winRate": 11.2,
+            "avgWin": 11.316,
+            "avgLoss": 4.119,
+            "profitFactor": 0.346,
+            "expectancy": -2.3903
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 17,
+            "wins": 0,
+            "losses": 17,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 3.298,
+            "profitFactor": 0.0,
+            "expectancy": -3.298
+          },
+          "RSI 40\u201350": {
+            "events": 94,
+            "wins": 11,
+            "losses": 83,
+            "winRate": 11.7,
+            "avgWin": 11.252,
+            "avgLoss": 3.593,
+            "profitFactor": 0.415,
+            "expectancy": -1.8561
+          },
+          "RSI 50\u201355": {
+            "events": 20,
+            "wins": 0,
+            "losses": 20,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 4.141,
+            "profitFactor": 0.0,
+            "expectancy": -4.141
+          },
+          "RSI 55\u201360": {
+            "events": 10,
+            "wins": 0,
+            "losses": 10,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 4.939,
+            "profitFactor": 0.0,
+            "expectancy": -4.939
+          },
+          "RSI 60\u201365": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 5.314,
+            "profitFactor": 0.0,
+            "expectancy": -5.314
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 140,
+            "wins": 10,
+            "losses": 130,
+            "winRate": 7.1,
+            "avgWin": 10.828,
+            "avgLoss": 3.794,
+            "profitFactor": 0.22,
+            "expectancy": -2.7558
+          },
+          "Move 3\u20134%": {
+            "events": 2,
+            "wins": 0,
+            "losses": 2,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.0,
+            "profitFactor": 0.0,
+            "expectancy": -2.0
+          },
+          "Move 4\u20135%": {
+            "events": 1,
+            "wins": 1,
+            "losses": 0,
+            "winRate": 100.0,
+            "avgWin": 15.495,
+            "avgLoss": 0,
+            "profitFactor": null,
+            "expectancy": 15.495
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 143,
+            "wins": 11,
+            "losses": 132,
+            "winRate": 7.7,
+            "avgWin": 11.252,
+            "avgLoss": 3.766,
+            "profitFactor": 0.249,
+            "expectancy": -2.6096
           }
         }
       },
@@ -83714,7 +83714,7 @@
       "emaSpread": 2.845,
       "rsi": 43.12,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.7,
+      "volumeRatio": 0.701,
       "momBucket": "Move <3%",
       "atr": 6.95,
       "atrStopFloor": 228.82,
@@ -84336,7 +84336,7 @@
       "emaSpread": 1.999,
       "rsi": 42.96,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 1.014,
+      "volumeRatio": 1.015,
       "momBucket": "Move <3%",
       "atr": 3.05,
       "atrStopFloor": 86.27,
@@ -85112,7 +85112,7 @@
       "emaSpread": 2.451,
       "rsi": 42.65,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.5,
+      "volumeRatio": 0.501,
       "momBucket": "Move <3%",
       "atr": 13.63,
       "atrStopFloor": 431.75,
@@ -85510,7 +85510,7 @@
       "emaSpread": 3.929,
       "rsi": 42.53,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.45,
+      "volumeRatio": 0.453,
       "momBucket": "Move <3%",
       "atr": 14.04,
       "atrStopFloor": 433.2,
@@ -85918,7 +85918,7 @@
       "emaSpread": 3.006,
       "rsi": 42.52,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.42,
+      "volumeRatio": 0.421,
       "momBucket": "Move <3%",
       "atr": 7.44,
       "atrStopFloor": 238.36,
@@ -86734,7 +86734,7 @@
       "emaSpread": 9.474,
       "rsi": 42.33,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 1.415,
+      "volumeRatio": 1.416,
       "momBucket": "Move 5\u20136%",
       "atr": 7.93,
       "atrStopFloor": 169.86,
@@ -86928,7 +86928,7 @@
       "emaSpread": 5.526,
       "rsi": 42.29,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.565,
+      "volumeRatio": 0.566,
       "momBucket": "Move <3%",
       "atr": 0.56,
       "atrStopFloor": 16.53,
@@ -87530,7 +87530,7 @@
       "emaSpread": 4.107,
       "rsi": 41.8,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.577,
+      "volumeRatio": 0.578,
       "momBucket": "Move <3%",
       "atr": 26.15,
       "atrStopFloor": 784.77,
@@ -87734,7 +87734,7 @@
       "emaSpread": 2.086,
       "rsi": 41.8,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.469,
+      "volumeRatio": 0.47,
       "momBucket": "Move <3%",
       "atr": 84.83,
       "atrStopFloor": 1986.46,
@@ -88550,7 +88550,7 @@
       "emaSpread": 6.358,
       "rsi": 41.38,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.23,
+      "volumeRatio": 0.231,
       "momBucket": "Move <3%",
       "atr": 55.84,
       "atrStopFloor": 1431.25,
@@ -89366,7 +89366,7 @@
       "emaSpread": 1.811,
       "rsi": 40.95,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.618,
+      "volumeRatio": 0.619,
       "momBucket": "Move <3%",
       "atr": 15.35,
       "atrStopFloor": 486.98,
@@ -90530,7 +90530,7 @@
       "emaSpread": 2.909,
       "rsi": 40.33,
       "rsiBucket": "RSI 40\u201350",
-      "volumeRatio": 0.84,
+      "volumeRatio": 0.841,
       "momBucket": "Move <3%",
       "atr": 3.99,
       "atrStopFloor": 158.36,
@@ -93252,7 +93252,7 @@
       "emaSpread": 5.197,
       "rsi": 38.37,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 1.052,
+      "volumeRatio": 1.053,
       "momBucket": "Move <3%",
       "atr": 1.03,
       "atrStopFloor": 34.12,
@@ -93456,7 +93456,7 @@
       "emaSpread": 4.341,
       "rsi": 38.33,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.951,
+      "volumeRatio": 0.952,
       "momBucket": "Move <3%",
       "atr": 4.01,
       "atrStopFloor": 113.21,
@@ -93660,7 +93660,7 @@
       "emaSpread": 5.414,
       "rsi": 38.26,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.56,
+      "volumeRatio": 0.561,
       "momBucket": "Move <3%",
       "atr": 14.04,
       "atrStopFloor": 514.5,
@@ -94493,200 +94493,6 @@
       "marketRegime": "positive"
     },
     {
-      "ticker": "BIRET.NS",
-      "name": "BIRET",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "No signal. EMA spread 1.18% | RSI 37.99",
-      "alertLevel": "normal",
-      "currentPrice": 314.56,
-      "ema20": 318.38,
-      "ema50": 322.17,
-      "emaSpread": 1.176,
-      "rsi": 37.99,
-      "rsiBucket": "RSI <40",
-      "volumeRatio": 1.208,
-      "momBucket": "Move <3%",
-      "atr": 3.33,
-      "atrStopFloor": 309.57,
-      "ema20StopFloor": 318.38,
-      "swingLowFloor": 310.03,
-      "isCompressed": true,
-      "isVolumeDryUp": false,
-      "stratA_active": false,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 323.45,
-        "boxLow": 310.03,
-        "boxDepth": 4.33,
-        "boxDuration": 0,
-        "ceilTouches": 0,
-        "floorTouches": 0,
-        "closeViolations": 0,
-        "boxNote": "Range too narrow: 4.3% < 20.0% required"
-      },
-      "cohort": "NONE",
-      "cohortLabel": "No convergence signal",
-      "framework": "B",
-      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
-      "backtest": {
-        "btEvents": 328,
-        "btWinRate": 0.0,
-        "btProfitFactor": 0.0,
-        "btExpectancy": -2.262,
-        "btMaxDrawdown": 11.48,
-        "btAvgMAE": 2.739,
-        "btAvgMFE": 4.277,
-        "btAvgWin": 0,
-        "btAvgLoss": 2.262,
-        "btMedT5": 0.05,
-        "btMedT20": 1.559,
-        "btMeetsRR": false,
-        "btNote": "328 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 328,
-            "wins": 0,
-            "losses": 328,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.0,
-            "profitFactor": 0.0,
-            "expectancy": -2.0
-          },
-          "atr1_5x": {
-            "events": 328,
-            "wins": 0,
-            "losses": 328,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.262,
-            "profitFactor": 0.0,
-            "expectancy": -2.262
-          },
-          "ema20": {
-            "events": 328,
-            "wins": 0,
-            "losses": 328,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 1.162,
-            "profitFactor": 0.0,
-            "expectancy": -1.162
-          },
-          "swingLow": {
-            "events": 328,
-            "wins": 0,
-            "losses": 328,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.104,
-            "profitFactor": 0.0,
-            "expectancy": -2.104
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 24,
-            "wins": 0,
-            "losses": 24,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.596,
-            "profitFactor": 0.0,
-            "expectancy": -2.596
-          },
-          "RSI 40\u201350": {
-            "events": 114,
-            "wins": 0,
-            "losses": 114,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.179,
-            "profitFactor": 0.0,
-            "expectancy": -2.179
-          },
-          "RSI 50\u201355": {
-            "events": 68,
-            "wins": 0,
-            "losses": 68,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.455,
-            "profitFactor": 0.0,
-            "expectancy": -2.455
-          },
-          "RSI 55\u201360": {
-            "events": 52,
-            "wins": 0,
-            "losses": 52,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.164,
-            "profitFactor": 0.0,
-            "expectancy": -2.164
-          },
-          "RSI 60\u201365": {
-            "events": 25,
-            "wins": 0,
-            "losses": 25,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.292,
-            "profitFactor": 0.0,
-            "expectancy": -2.292
-          },
-          "RSI >65": {
-            "events": 45,
-            "wins": 0,
-            "losses": 45,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.103,
-            "profitFactor": 0.0,
-            "expectancy": -2.103
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 324,
-            "wins": 0,
-            "losses": 324,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.263,
-            "profitFactor": 0.0,
-            "expectancy": -2.263
-          },
-          "Move 3\u20134%": {
-            "events": 4,
-            "wins": 0,
-            "losses": 4,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.175,
-            "profitFactor": 0.0,
-            "expectancy": -2.175
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 328,
-            "wins": 0,
-            "losses": 328,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 2.262,
-            "profitFactor": 0.0,
-            "expectancy": -2.262
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
       "ticker": "JPPOWER.NS",
       "name": "JPPOWER",
       "sector": "NSE",
@@ -94700,7 +94506,7 @@
       "emaSpread": 5.297,
       "rsi": 37.87,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.617,
+      "volumeRatio": 0.618,
       "momBucket": "Move <3%",
       "atr": 0.29,
       "atrStopFloor": 12.6,
@@ -95556,7 +95362,7 @@
       "emaSpread": 1.422,
       "rsi": 36.92,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 1.036,
+      "volumeRatio": 1.04,
       "momBucket": "Move <3%",
       "atr": 12.43,
       "atrStopFloor": 591.21,
@@ -95954,7 +95760,7 @@
       "emaSpread": 4.294,
       "rsi": 36.68,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.767,
+      "volumeRatio": 0.768,
       "momBucket": "Move <3%",
       "atr": 30.79,
       "atrStopFloor": 1029.51,
@@ -96566,7 +96372,7 @@
       "emaSpread": 1.79,
       "rsi": 36.27,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 5.438,
+      "volumeRatio": 5.44,
       "momBucket": "Move >8%",
       "atr": 7.14,
       "atrStopFloor": 182.85,
@@ -96954,7 +96760,7 @@
       "emaSpread": 6.273,
       "rsi": 35.48,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.42,
+      "volumeRatio": 0.421,
       "momBucket": "Move <3%",
       "atr": 11.44,
       "atrStopFloor": 452.9,
@@ -97158,7 +96964,7 @@
       "emaSpread": 5.552,
       "rsi": 35.47,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.51,
+      "volumeRatio": 0.513,
       "momBucket": "Move <3%",
       "atr": 4.15,
       "atrStopFloor": 140.22,
@@ -97981,220 +97787,6 @@
       "marketRegime": "positive"
     },
     {
-      "ticker": "MANAPPURAM.NS",
-      "name": "MANAPPURAM",
-      "sector": "NSE",
-      "isSeed": false,
-      "status": "ok",
-      "alert": "No signal. EMA spread 5.58% | RSI 34.57",
-      "alertLevel": "normal",
-      "currentPrice": 265.0,
-      "ema20": 282.99,
-      "ema50": 299.7,
-      "emaSpread": 5.576,
-      "rsi": 34.57,
-      "rsiBucket": "RSI <40",
-      "volumeRatio": 1.116,
-      "momBucket": "Move <3%",
-      "atr": 11.11,
-      "atrStopFloor": 248.34,
-      "ema20StopFloor": 282.99,
-      "swingLowFloor": 259.0,
-      "isCompressed": false,
-      "isVolumeDryUp": false,
-      "stratA_active": false,
-      "stratB_active": false,
-      "box": {
-        "stratB_active": false,
-        "boxHigh": 329.8,
-        "boxLow": 259.0,
-        "boxDepth": 27.34,
-        "boxDuration": 21,
-        "ceilTouches": 6,
-        "floorTouches": 2,
-        "closeViolations": 0,
-        "boxNote": "Box 27.3% deep | 21d | Ceil touches: 6 | Floor touches: 2 | Close violations: 0 \u2190 need 3 floor touches"
-      },
-      "cohort": "NONE",
-      "cohortLabel": "No convergence signal",
-      "framework": "B",
-      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
-      "backtest": {
-        "btEvents": 110,
-        "btWinRate": 35.5,
-        "btProfitFactor": 1.447,
-        "btExpectancy": 1.2917,
-        "btMaxDrawdown": 33.66,
-        "btAvgMAE": 7.283,
-        "btAvgMFE": 10.216,
-        "btAvgWin": 11.731,
-        "btAvgLoss": 4.454,
-        "btMedT5": 1.327,
-        "btMedT20": 5.658,
-        "btMeetsRR": false,
-        "btNote": "110 events (ATR stop) | 36-month window",
-        "btStopComparison": {
-          "fixed2pct": {
-            "events": 110,
-            "wins": 24,
-            "losses": 86,
-            "winRate": 21.8,
-            "avgWin": 11.72,
-            "avgLoss": 2.0,
-            "profitFactor": 1.635,
-            "expectancy": 0.991
-          },
-          "atr1_5x": {
-            "events": 110,
-            "wins": 39,
-            "losses": 71,
-            "winRate": 35.5,
-            "avgWin": 11.731,
-            "avgLoss": 4.454,
-            "profitFactor": 1.447,
-            "expectancy": 1.2917
-          },
-          "ema20": {
-            "events": 110,
-            "wins": 17,
-            "losses": 93,
-            "winRate": 15.5,
-            "avgWin": 11.27,
-            "avgLoss": 2.664,
-            "profitFactor": 0.773,
-            "expectancy": -0.5042
-          },
-          "swingLow": {
-            "events": 110,
-            "wins": 43,
-            "losses": 67,
-            "winRate": 39.1,
-            "avgWin": 11.671,
-            "avgLoss": 4.696,
-            "profitFactor": 1.595,
-            "expectancy": 1.7035
-          }
-        },
-        "btRSIBuckets": {
-          "RSI <40": {
-            "events": 13,
-            "wins": 1,
-            "losses": 12,
-            "winRate": 7.7,
-            "avgWin": 13.475,
-            "avgLoss": 4.462,
-            "profitFactor": 0.252,
-            "expectancy": -3.0809
-          },
-          "RSI 40\u201350": {
-            "events": 44,
-            "wins": 16,
-            "losses": 28,
-            "winRate": 36.4,
-            "avgWin": 12.566,
-            "avgLoss": 4.718,
-            "profitFactor": 1.522,
-            "expectancy": 1.5734
-          },
-          "RSI 50\u201355": {
-            "events": 23,
-            "wins": 8,
-            "losses": 15,
-            "winRate": 34.8,
-            "avgWin": 10.929,
-            "avgLoss": 4.271,
-            "profitFactor": 1.365,
-            "expectancy": 1.0186
-          },
-          "RSI 55\u201360": {
-            "events": 15,
-            "wins": 6,
-            "losses": 9,
-            "winRate": 40.0,
-            "avgWin": 11.338,
-            "avgLoss": 4.392,
-            "profitFactor": 1.721,
-            "expectancy": 1.9
-          },
-          "RSI 60\u201365": {
-            "events": 10,
-            "wins": 6,
-            "losses": 4,
-            "winRate": 60.0,
-            "avgWin": 11.193,
-            "avgLoss": 2.696,
-            "profitFactor": 6.228,
-            "expectancy": 5.6374
-          },
-          "RSI >65": {
-            "events": 5,
-            "wins": 2,
-            "losses": 3,
-            "winRate": 40.0,
-            "avgWin": 10.175,
-            "avgLoss": 5.402,
-            "profitFactor": 1.256,
-            "expectancy": 0.8288
-          }
-        },
-        "btMomBuckets": {
-          "Move <3%": {
-            "events": 104,
-            "wins": 36,
-            "losses": 68,
-            "winRate": 34.6,
-            "avgWin": 11.685,
-            "avgLoss": 4.482,
-            "profitFactor": 1.38,
-            "expectancy": 1.1118
-          },
-          "Move 3\u20134%": {
-            "events": 4,
-            "wins": 2,
-            "losses": 2,
-            "winRate": 50.0,
-            "avgWin": 11.691,
-            "avgLoss": 2.75,
-            "profitFactor": 4.252,
-            "expectancy": 4.4705
-          },
-          "Move 4\u20135%": {
-            "events": 1,
-            "wins": 0,
-            "losses": 1,
-            "winRate": 0.0,
-            "avgWin": 0,
-            "avgLoss": 5.96,
-            "profitFactor": 0.0,
-            "expectancy": -5.96
-          },
-          "Move 5\u20136%": {
-            "events": 1,
-            "wins": 1,
-            "losses": 0,
-            "winRate": 100.0,
-            "avgWin": 13.475,
-            "avgLoss": 0,
-            "profitFactor": null,
-            "expectancy": 13.475
-          }
-        },
-        "btRegimeSplit": {
-          "positive": {
-            "events": 110,
-            "wins": 39,
-            "losses": 71,
-            "winRate": 35.5,
-            "avgWin": 11.731,
-            "avgLoss": 4.454,
-            "profitFactor": 1.447,
-            "expectancy": 1.2917
-          }
-        }
-      },
-      "marketRegime": "positive"
-    },
-    {
       "ticker": "IFCI.NS",
       "name": "IFCI",
       "sector": "NSE",
@@ -98409,6 +98001,220 @@
       "marketRegime": "positive"
     },
     {
+      "ticker": "MANAPPURAM.NS",
+      "name": "MANAPPURAM",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "No signal. EMA spread 5.58% | RSI 34.57",
+      "alertLevel": "normal",
+      "currentPrice": 265.0,
+      "ema20": 282.99,
+      "ema50": 299.7,
+      "emaSpread": 5.576,
+      "rsi": 34.57,
+      "rsiBucket": "RSI <40",
+      "volumeRatio": 1.117,
+      "momBucket": "Move <3%",
+      "atr": 11.11,
+      "atrStopFloor": 248.34,
+      "ema20StopFloor": 282.99,
+      "swingLowFloor": 259.0,
+      "isCompressed": false,
+      "isVolumeDryUp": false,
+      "stratA_active": false,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 329.8,
+        "boxLow": 259.0,
+        "boxDepth": 27.34,
+        "boxDuration": 21,
+        "ceilTouches": 6,
+        "floorTouches": 2,
+        "closeViolations": 0,
+        "boxNote": "Box 27.3% deep | 21d | Ceil touches: 6 | Floor touches: 2 | Close violations: 0 \u2190 need 3 floor touches"
+      },
+      "cohort": "NONE",
+      "cohortLabel": "No convergence signal",
+      "framework": "B",
+      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
+      "backtest": {
+        "btEvents": 110,
+        "btWinRate": 35.5,
+        "btProfitFactor": 1.447,
+        "btExpectancy": 1.2917,
+        "btMaxDrawdown": 33.66,
+        "btAvgMAE": 7.283,
+        "btAvgMFE": 10.216,
+        "btAvgWin": 11.731,
+        "btAvgLoss": 4.454,
+        "btMedT5": 1.327,
+        "btMedT20": 5.658,
+        "btMeetsRR": false,
+        "btNote": "110 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 110,
+            "wins": 24,
+            "losses": 86,
+            "winRate": 21.8,
+            "avgWin": 11.72,
+            "avgLoss": 2.0,
+            "profitFactor": 1.635,
+            "expectancy": 0.991
+          },
+          "atr1_5x": {
+            "events": 110,
+            "wins": 39,
+            "losses": 71,
+            "winRate": 35.5,
+            "avgWin": 11.731,
+            "avgLoss": 4.454,
+            "profitFactor": 1.447,
+            "expectancy": 1.2917
+          },
+          "ema20": {
+            "events": 110,
+            "wins": 17,
+            "losses": 93,
+            "winRate": 15.5,
+            "avgWin": 11.27,
+            "avgLoss": 2.664,
+            "profitFactor": 0.773,
+            "expectancy": -0.5042
+          },
+          "swingLow": {
+            "events": 110,
+            "wins": 43,
+            "losses": 67,
+            "winRate": 39.1,
+            "avgWin": 11.671,
+            "avgLoss": 4.696,
+            "profitFactor": 1.595,
+            "expectancy": 1.7035
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 13,
+            "wins": 1,
+            "losses": 12,
+            "winRate": 7.7,
+            "avgWin": 13.475,
+            "avgLoss": 4.462,
+            "profitFactor": 0.252,
+            "expectancy": -3.0809
+          },
+          "RSI 40\u201350": {
+            "events": 44,
+            "wins": 16,
+            "losses": 28,
+            "winRate": 36.4,
+            "avgWin": 12.566,
+            "avgLoss": 4.718,
+            "profitFactor": 1.522,
+            "expectancy": 1.5734
+          },
+          "RSI 50\u201355": {
+            "events": 23,
+            "wins": 8,
+            "losses": 15,
+            "winRate": 34.8,
+            "avgWin": 10.929,
+            "avgLoss": 4.271,
+            "profitFactor": 1.365,
+            "expectancy": 1.0186
+          },
+          "RSI 55\u201360": {
+            "events": 15,
+            "wins": 6,
+            "losses": 9,
+            "winRate": 40.0,
+            "avgWin": 11.338,
+            "avgLoss": 4.392,
+            "profitFactor": 1.721,
+            "expectancy": 1.9
+          },
+          "RSI 60\u201365": {
+            "events": 10,
+            "wins": 6,
+            "losses": 4,
+            "winRate": 60.0,
+            "avgWin": 11.193,
+            "avgLoss": 2.696,
+            "profitFactor": 6.228,
+            "expectancy": 5.6374
+          },
+          "RSI >65": {
+            "events": 5,
+            "wins": 2,
+            "losses": 3,
+            "winRate": 40.0,
+            "avgWin": 10.175,
+            "avgLoss": 5.402,
+            "profitFactor": 1.256,
+            "expectancy": 0.8288
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 104,
+            "wins": 36,
+            "losses": 68,
+            "winRate": 34.6,
+            "avgWin": 11.685,
+            "avgLoss": 4.482,
+            "profitFactor": 1.38,
+            "expectancy": 1.1118
+          },
+          "Move 3\u20134%": {
+            "events": 4,
+            "wins": 2,
+            "losses": 2,
+            "winRate": 50.0,
+            "avgWin": 11.691,
+            "avgLoss": 2.75,
+            "profitFactor": 4.252,
+            "expectancy": 4.4705
+          },
+          "Move 4\u20135%": {
+            "events": 1,
+            "wins": 0,
+            "losses": 1,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 5.96,
+            "profitFactor": 0.0,
+            "expectancy": -5.96
+          },
+          "Move 5\u20136%": {
+            "events": 1,
+            "wins": 1,
+            "losses": 0,
+            "winRate": 100.0,
+            "avgWin": 13.475,
+            "avgLoss": 0,
+            "profitFactor": null,
+            "expectancy": 13.475
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 110,
+            "wins": 39,
+            "losses": 71,
+            "winRate": 35.5,
+            "avgWin": 11.731,
+            "avgLoss": 4.454,
+            "profitFactor": 1.447,
+            "expectancy": 1.2917
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
       "ticker": "KARURVYSYA.NS",
       "name": "KARURVYSYA",
       "sector": "NSE",
@@ -98422,7 +98228,7 @@
       "emaSpread": 2.178,
       "rsi": 34.31,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 2.345,
+      "volumeRatio": 2.347,
       "momBucket": "Move 5\u20136%",
       "atr": 13.86,
       "atrStopFloor": 311.21,
@@ -98607,6 +98413,200 @@
             "avgLoss": 4.037,
             "profitFactor": 1.386,
             "expectancy": 1.0623
+          }
+        }
+      },
+      "marketRegime": "positive"
+    },
+    {
+      "ticker": "BIRET.NS",
+      "name": "BIRET",
+      "sector": "NSE",
+      "isSeed": false,
+      "status": "ok",
+      "alert": "No signal. EMA spread 1.24% | RSI 34.03",
+      "alertLevel": "normal",
+      "currentPrice": 312.39,
+      "ema20": 317.81,
+      "ema50": 321.79,
+      "emaSpread": 1.237,
+      "rsi": 34.03,
+      "rsiBucket": "RSI <40",
+      "volumeRatio": 1.986,
+      "momBucket": "Move <3%",
+      "atr": 3.27,
+      "atrStopFloor": 307.48,
+      "ema20StopFloor": 317.81,
+      "swingLowFloor": 311.71,
+      "isCompressed": true,
+      "isVolumeDryUp": false,
+      "stratA_active": false,
+      "stratB_active": false,
+      "box": {
+        "stratB_active": false,
+        "boxHigh": 323.45,
+        "boxLow": 311.71,
+        "boxDepth": 3.77,
+        "boxDuration": 0,
+        "ceilTouches": 0,
+        "floorTouches": 0,
+        "closeViolations": 0,
+        "boxNote": "Range too narrow: 3.8% < 20.0% required"
+      },
+      "cohort": "NONE",
+      "cohortLabel": "No convergence signal",
+      "framework": "B",
+      "frameworkDesc": "Framework B \u2014 Bottom-Sweep Accumulation (3\u201324 months). Price below EMA-50.",
+      "backtest": {
+        "btEvents": 328,
+        "btWinRate": 0.0,
+        "btProfitFactor": 0.0,
+        "btExpectancy": -2.262,
+        "btMaxDrawdown": 11.48,
+        "btAvgMAE": 2.739,
+        "btAvgMFE": 4.277,
+        "btAvgWin": 0,
+        "btAvgLoss": 2.262,
+        "btMedT5": 0.05,
+        "btMedT20": 1.559,
+        "btMeetsRR": false,
+        "btNote": "328 events (ATR stop) | 36-month window",
+        "btStopComparison": {
+          "fixed2pct": {
+            "events": 328,
+            "wins": 0,
+            "losses": 328,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.0,
+            "profitFactor": 0.0,
+            "expectancy": -2.0
+          },
+          "atr1_5x": {
+            "events": 328,
+            "wins": 0,
+            "losses": 328,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.262,
+            "profitFactor": 0.0,
+            "expectancy": -2.262
+          },
+          "ema20": {
+            "events": 328,
+            "wins": 0,
+            "losses": 328,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 1.162,
+            "profitFactor": 0.0,
+            "expectancy": -1.162
+          },
+          "swingLow": {
+            "events": 328,
+            "wins": 0,
+            "losses": 328,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.104,
+            "profitFactor": 0.0,
+            "expectancy": -2.104
+          }
+        },
+        "btRSIBuckets": {
+          "RSI <40": {
+            "events": 24,
+            "wins": 0,
+            "losses": 24,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.596,
+            "profitFactor": 0.0,
+            "expectancy": -2.596
+          },
+          "RSI 40\u201350": {
+            "events": 114,
+            "wins": 0,
+            "losses": 114,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.179,
+            "profitFactor": 0.0,
+            "expectancy": -2.179
+          },
+          "RSI 50\u201355": {
+            "events": 68,
+            "wins": 0,
+            "losses": 68,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.455,
+            "profitFactor": 0.0,
+            "expectancy": -2.455
+          },
+          "RSI 55\u201360": {
+            "events": 52,
+            "wins": 0,
+            "losses": 52,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.164,
+            "profitFactor": 0.0,
+            "expectancy": -2.164
+          },
+          "RSI 60\u201365": {
+            "events": 25,
+            "wins": 0,
+            "losses": 25,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.292,
+            "profitFactor": 0.0,
+            "expectancy": -2.292
+          },
+          "RSI >65": {
+            "events": 45,
+            "wins": 0,
+            "losses": 45,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.103,
+            "profitFactor": 0.0,
+            "expectancy": -2.103
+          }
+        },
+        "btMomBuckets": {
+          "Move <3%": {
+            "events": 324,
+            "wins": 0,
+            "losses": 324,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.263,
+            "profitFactor": 0.0,
+            "expectancy": -2.263
+          },
+          "Move 3\u20134%": {
+            "events": 4,
+            "wins": 0,
+            "losses": 4,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.175,
+            "profitFactor": 0.0,
+            "expectancy": -2.175
+          }
+        },
+        "btRegimeSplit": {
+          "positive": {
+            "events": 328,
+            "wins": 0,
+            "losses": 328,
+            "winRate": 0.0,
+            "avgWin": 0,
+            "avgLoss": 2.262,
+            "profitFactor": 0.0,
+            "expectancy": -2.262
           }
         }
       },
@@ -99054,7 +99054,7 @@
       "emaSpread": 2.469,
       "rsi": 32.94,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 2.878,
+      "volumeRatio": 2.879,
       "momBucket": "Move <3%",
       "atr": 1.39,
       "atrStopFloor": 73.22,
@@ -99248,7 +99248,7 @@
       "emaSpread": 3.075,
       "rsi": 32.54,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 1.729,
+      "volumeRatio": 1.73,
       "momBucket": "Move <3%",
       "atr": 9.83,
       "atrStopFloor": 392.76,
@@ -99840,7 +99840,7 @@
       "emaSpread": 8.659,
       "rsi": 31.66,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.617,
+      "volumeRatio": 0.618,
       "momBucket": "Move <3%",
       "atr": 2.26,
       "atrStopFloor": 49.1,
@@ -100064,7 +100064,7 @@
       "emaSpread": 9.082,
       "rsi": 30.63,
       "rsiBucket": "RSI <40",
-      "volumeRatio": 0.373,
+      "volumeRatio": 0.374,
       "momBucket": "Move <3%",
       "atr": 8.8,
       "atrStopFloor": 277.09,
