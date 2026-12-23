@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T17:50:48.348408Z",
+  "lastUpdated": "2026-12-23T10:42:24.041136Z",
   "marketStatus": "Closed",
   "yahooStatus": {
     "status": "Partial",
@@ -24,7 +24,7 @@
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/1",
       "notes": "Strong fundamentals, diversified business model",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "TATA001",
@@ -43,7 +43,7 @@
       "fetchStatus": "Cached",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/2",
       "notes": "Technical breakout pattern, short-term momentum",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "INFY001",
@@ -53,16 +53,16 @@
       "strategy": "long-term",
       "entryDate": "2026-03-01",
       "entryPrice": 1600.0,
-      "currentPrice": 1118.1,
+      "currentPrice": 1106.0,
       "targetExitMin": 1850.0,
       "targetExitMax": 2100.0,
       "stopLoss": 1450.0,
-      "performance": -30.12,
+      "performance": -30.88,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/3",
       "notes": "IT sector leader, consistent dividend payer",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "HDFC001",
@@ -72,16 +72,16 @@
       "strategy": "long-term",
       "entryDate": "2026-01-15",
       "entryPrice": 1650.0,
-      "currentPrice": 864.7,
+      "currentPrice": 865.0,
       "targetExitMin": 1900.0,
       "targetExitMax": 2200.0,
       "stopLoss": 1500.0,
-      "performance": -47.59,
+      "performance": -47.58,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/4",
       "notes": "Banking sector heavyweight, stable growth",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "TCS001",
@@ -91,16 +91,16 @@
       "strategy": "long-term",
       "entryDate": "2026-02-20",
       "entryPrice": 3500.0,
-      "currentPrice": 2533.0,
+      "currentPrice": 2500.0,
       "targetExitMin": 3900.0,
       "targetExitMax": 4300.0,
       "stopLoss": 3200.0,
-      "performance": -27.63,
+      "performance": -28.57,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/5",
       "notes": "IT giant, strong order book",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "BAJFIN001",
@@ -110,16 +110,16 @@
       "strategy": "swing",
       "entryDate": "2026-03-10",
       "entryPrice": 6800.0,
-      "currentPrice": 1067.7,
+      "currentPrice": 1087.0,
       "targetExitMin": 7200.0,
       "targetExitMax": 7600.0,
       "stopLoss": 6500.0,
-      "performance": -84.3,
+      "performance": -84.01,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/6",
       "notes": "NBFC leader, technical setup for short-term gain",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "ASIAN001",
@@ -129,16 +129,16 @@
       "strategy": "long-term",
       "entryDate": "2026-01-25",
       "entryPrice": 3200.0,
-      "currentPrice": 2485.0,
+      "currentPrice": 2515.0,
       "targetExitMin": 3600.0,
       "targetExitMax": 4000.0,
       "stopLoss": 2950.0,
-      "performance": -22.34,
+      "performance": -21.41,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/7",
       "notes": "Paint sector leader, strong brand",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "MARUTI001",
@@ -148,16 +148,16 @@
       "strategy": "swing",
       "entryDate": "2026-03-15",
       "entryPrice": 10500.0,
-      "currentPrice": 13625.0,
+      "currentPrice": 13450.0,
       "targetExitMin": 11200.0,
       "targetExitMax": 11800.0,
       "stopLoss": 10100.0,
-      "performance": 29.76,
+      "performance": 28.1,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/8",
       "notes": "Auto sector recovery play, momentum trade",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "ICICI001",
@@ -167,16 +167,16 @@
       "strategy": "long-term",
       "entryDate": "2026-02-10",
       "entryPrice": 1050.0,
-      "currentPrice": 1620.0,
+      "currentPrice": 1632.1,
       "targetExitMin": 1200.0,
       "targetExitMax": 1400.0,
       "stopLoss": 950.0,
-      "performance": 54.29,
+      "performance": 55.44,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/9",
       "notes": "Private bank with strong retail franchise",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "WIPRO001",
@@ -186,16 +186,16 @@
       "strategy": "swing",
       "entryDate": "2026-03-20",
       "entryPrice": 450.0,
-      "currentPrice": 189.35,
+      "currentPrice": 187.06,
       "targetExitMin": 485.0,
       "targetExitMax": 520.0,
       "stopLoss": 430.0,
-      "performance": -57.92,
+      "performance": -58.43,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/10",
       "notes": "IT sector value play, technical bounce expected",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "BHARTI001",
@@ -214,7 +214,7 @@
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/11",
       "notes": "Telecom leader, 5G rollout beneficiary",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "SUNPHARMA001",
@@ -224,16 +224,16 @@
       "strategy": "swing",
       "entryDate": "2026-03-05",
       "entryPrice": 1450.0,
-      "currentPrice": 2150.0,
+      "currentPrice": 2154.0,
       "targetExitMin": 1550.0,
       "targetExitMax": 1650.0,
       "stopLoss": 1380.0,
-      "performance": 48.28,
+      "performance": 48.55,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/12",
       "notes": "Pharma sector momentum, short-term trade",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "HIND001",
@@ -243,16 +243,16 @@
       "strategy": "long-term",
       "entryDate": "2026-02-01",
       "entryPrice": 2600.0,
-      "currentPrice": 2152.5,
+      "currentPrice": 2189.0,
       "targetExitMin": 2900.0,
       "targetExitMax": 3200.0,
       "stopLoss": 2400.0,
-      "performance": -17.21,
+      "performance": -15.81,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/13",
       "notes": "FMCG giant, defensive stock",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "AXIS001",
@@ -262,16 +262,16 @@
       "strategy": "swing",
       "entryDate": "2026-03-12",
       "entryPrice": 1080.0,
-      "currentPrice": 1395.0,
+      "currentPrice": 1401.1,
       "targetExitMin": 1150.0,
       "targetExitMax": 1220.0,
       "stopLoss": 1030.0,
-      "performance": 29.17,
+      "performance": 29.73,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/14",
       "notes": "Banking sector technical breakout",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "COAL001",
@@ -281,16 +281,16 @@
       "strategy": "long-term",
       "entryDate": "2026-01-30",
       "entryPrice": 420.0,
-      "currentPrice": 388.35,
+      "currentPrice": 382.4,
       "targetExitMin": 480.0,
       "targetExitMax": 550.0,
       "stopLoss": 380.0,
-      "performance": -7.54,
+      "performance": -8.95,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/15",
       "notes": "PSU with high dividend yield",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "TECH001",
@@ -300,16 +300,16 @@
       "strategy": "swing",
       "entryDate": "2026-03-18",
       "entryPrice": 1250.0,
-      "currentPrice": 950.75,
+      "currentPrice": 924.1,
       "targetExitMin": 1330.0,
       "targetExitMax": 1410.0,
       "stopLoss": 1190.0,
-      "performance": -23.94,
+      "performance": -26.07,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/16",
       "notes": "IT sector recovery play, 5G exposure",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "ULTRA001",
@@ -319,16 +319,16 @@
       "strategy": "long-term",
       "entryDate": "2026-02-15",
       "entryPrice": 8500.0,
-      "currentPrice": 11844.0,
+      "currentPrice": 11930.0,
       "targetExitMin": 9500.0,
       "targetExitMax": 10500.0,
       "stopLoss": 7800.0,
-      "performance": 39.34,
+      "performance": 40.35,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/17",
       "notes": "Cement sector leader, infrastructure play",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "TITAN001",
@@ -338,16 +338,16 @@
       "strategy": "swing",
       "entryDate": "2026-03-08",
       "entryPrice": 3200.0,
-      "currentPrice": 4800.0,
+      "currentPrice": 4845.0,
       "targetExitMin": 3400.0,
       "targetExitMax": 3600.0,
       "stopLoss": 3050.0,
-      "performance": 50.0,
+      "performance": 51.41,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/18",
       "notes": "Jewelry sector leader, festive season play",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "NTPC001",
@@ -357,16 +357,16 @@
       "strategy": "long-term",
       "entryDate": "2026-01-12",
       "entryPrice": 280.0,
-      "currentPrice": 317.9,
+      "currentPrice": 319.4,
       "targetExitMin": 320.0,
       "targetExitMax": 360.0,
       "stopLoss": 255.0,
-      "performance": 13.54,
+      "performance": 14.07,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/19",
       "notes": "Power sector PSU, dividend stock",
-      "runId": 1797961844
+      "runId": 1798022537
     },
     {
       "id": "ADANI001",
@@ -376,16 +376,16 @@
       "strategy": "swing",
       "entryDate": "2026-03-22",
       "entryPrice": 2800.0,
-      "currentPrice": 2268.3,
+      "currentPrice": 2260.0,
       "targetExitMin": 3000.0,
       "targetExitMax": 3200.0,
       "stopLoss": 2650.0,
-      "performance": -18.99,
+      "performance": -19.29,
       "priceSource": "Yahoo",
       "fetchStatus": "Live",
       "discussionUrl": "https://github.com/ArunchandMR/stock-literacy-platform/discussions/20",
       "notes": "High beta stock, momentum trade",
-      "runId": 1797961844
+      "runId": 1798022537
     }
   ]
 }
